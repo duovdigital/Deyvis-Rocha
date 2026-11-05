@@ -1,0 +1,1538 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Brand Book</title>
+<style>
+/* Brand Book · via.digital autônomos · template 1.0 (03/11/2026)
+   Cores: só os 11 tokens. Fontes: só o grupo escolhido (fontGroup). Tons de apoio calculados a partir de --bg e --dark. */
+:root{
+  --bg:#F8F5EF;--bg-secondary:#EDE6DA;--dark:#274A43;--on-dark:#F8F5EF;--title:#274A43;--text:#263B36;
+  --caption:#53635A;--accent:#B66D50;--border:#C5C7B9;--button:#274A43;--button-text:#FFFFFF;
+  --font-title:Georgia,'Times New Roman',serif;--font-body:Arial,Helvetica,sans-serif;
+  --line:color-mix(in srgb,var(--text) 16%,transparent);
+  --line-dark:color-mix(in srgb,var(--on-dark) 22%,transparent);
+  --card:color-mix(in srgb,var(--bg) 55%,transparent);
+  --card-dark:color-mix(in srgb,var(--on-dark) 6%,transparent);
+  --top-h:84px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--top-h) + 28px)}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.7 var(--font-body);overflow-wrap:anywhere}
+[hidden]{display:none!important}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+h1,h2,h3,h4{font-family:var(--font-title);font-weight:400;color:var(--title);margin:0;line-height:1.1}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+::selection{background:var(--bg-secondary)}
+.skip{position:fixed;top:-100px;left:12px;z-index:60;padding:10px 14px;background:var(--bg)}
+.skip:focus{top:12px}
+.wrap{width:min(1180px,calc(100% - 64px));margin:auto}
+.eyebrow{display:block;font:600 11px/1.5 var(--font-body);letter-spacing:.22em;text-transform:uppercase;color:var(--caption);margin-bottom:14px}
+.small{font-size:14px}.muted{color:var(--caption)}
+
+/* ---------- topo fixo ---------- */
+.top{position:fixed;inset:0 0 auto 0;z-index:40;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.modebar{font:600 10px/1.4 var(--font-body);letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:6px 16px;background:var(--dark);color:var(--on-dark)}
+.top-inner{height:var(--top-h);display:flex;align-items:center;justify-content:space-between;gap:28px}
+.top-logo{flex:none;display:block}
+.top-logo img{height:auto;width:160px;object-fit:contain}
+.nav{display:flex;gap:24px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.nav::-webkit-scrollbar{display:none}
+.nav a{font-size:14px;letter-spacing:.06em;text-decoration:none;white-space:nowrap;color:var(--text);opacity:.72;padding:6px 0;border-bottom:1px solid transparent}
+.nav a:hover,.nav a:focus-visible,.nav a.on{opacity:1;color:var(--title);border-color:var(--accent)}
+
+/* ---------- capa ---------- */
+.hero{min-height:100vh;min-height:100svh;padding:calc(var(--top-h) + 90px) 0 80px;display:flex;align-items:center;position:relative;overflow:hidden;background:var(--bg-secondary)}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center}
+.hero:before{content:'';position:absolute;inset:0;z-index:1;background:color-mix(in srgb,var(--bg) 70%,transparent)}
+.hero-content{position:relative;z-index:2}
+.hero h1{font-size:clamp(46px,6.2vw,88px);line-height:1.02;letter-spacing:-.015em;max-width:780px}
+.hero .intro{font-size:clamp(18px,1.6vw,21px);max-width:560px;margin:30px 0 0;line-height:1.6}
+.hero-meta{display:flex;gap:24px;margin-top:64px;font:600 11px/1.5 var(--font-body);text-transform:uppercase;letter-spacing:.16em;flex-wrap:wrap}
+.hero-meta span{border-top:1px solid var(--text);padding-top:12px;min-width:170px}
+.hero-sign{display:flex;align-items:center;gap:14px;margin-top:40px}
+.hero-sign img{width:112px;height:auto}
+.hero-sign small{font-size:12px;color:var(--caption);letter-spacing:.04em}
+
+/* ---------- seções ---------- */
+.section{padding:112px 0;position:relative;overflow:hidden}
+.section.soft{background:var(--bg-secondary)}
+.section.dark,.dark{background:var(--dark);color:var(--on-dark)}
+.dark h2,.dark h3,.dark h4{color:var(--on-dark)}
+.dark .eyebrow,.dark .muted{color:color-mix(in srgb,var(--on-dark) 72%,transparent)}
+.textured{background-color:var(--dark);background-size:cover;background-position:center;background-repeat:no-repeat}
+#messages .card h3{font-size:24px;font-weight:200}
+.textured:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,color-mix(in srgb,var(--dark) 92%,transparent),color-mix(in srgb,var(--dark) 80%,transparent))}
+.textured>.wrap{position:relative}
+.section-head{display:grid;grid-template-columns:200px 1fr;gap:28px;border-top:1px solid var(--line);padding-top:26px;margin-bottom:56px}
+.dark .section-head{border-color:var(--line-dark)}
+.section-head .index{font:400 28px/1 var(--font-title);color:var(--accent)}
+.section-head .index small{display:block;font:600 11px/1.5 var(--font-body);letter-spacing:.22em;text-transform:uppercase;color:var(--caption);margin-top:12px}
+.dark .section-head .index small{color:color-mix(in srgb,var(--on-dark) 72%,transparent)}
+.section-head h2{font-size:clamp(36px,5.2vw,68px);letter-spacing:-.015em;line-height:1.05}
+.section-head p{max-width:680px;margin:20px 0 0;font-size:18px}
+html[data-estilo="manuscrita"] .section-head .index{font-family:var(--font-body);font-weight:700;font-size:24px}
+.sub{font:600 11px/1.5 var(--font-body);letter-spacing:.22em;text-transform:uppercase;color:var(--caption);margin:64px 0 18px;display:flex;align-items:center;gap:16px}
+.sub:after{content:'';flex:1;height:1px;background:var(--line)}
+.dark .sub{color:color-mix(in srgb,var(--on-dark) 72%,transparent)}.dark .sub:after{background:var(--line-dark)}
+
+/* ---------- grades, cartões, listas ---------- */
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.card{border:1px solid var(--line);padding:32px;background:var(--card)}
+.dark .card{background:var(--card-dark);border-color:var(--line-dark)}
+.card h3{font-size:clamp(22px,2vw,28px);line-height:1.2;margin:4px 0 14px}
+.card p:last-child,.card ul:last-child{margin-bottom:0}
+.card.solid{background:var(--dark);color:var(--on-dark);border-color:var(--dark)}
+.card.solid h3{color:var(--on-dark)}.card.solid .eyebrow{color:color-mix(in srgb,var(--on-dark) 72%,transparent)}
+.rules{padding-left:20px;margin:0}.rules li{margin-bottom:9px}
+.rules li::marker{color:var(--accent)}
+.pill{display:inline-block;border:1px solid currentColor;border-radius:50px;padding:5px 16px;margin:4px 6px 4px 0;font-size:15px}
+.pill.off{opacity:.62;text-decoration:line-through;text-decoration-color:var(--accent)}
+.values{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:24px}
+.values div{background:var(--bg);padding:26px}
+.values h4{font-size:22px;margin:0 0 8px}
+.values p{margin:0;font-size:15px}
+.statement{font:400 clamp(28px,3.6vw,46px)/1.2 var(--font-title);color:var(--title);max-width:920px;margin:0}
+.dark .statement{color:var(--on-dark)}
+.lead{font-size:19px;max-width:680px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;background:var(--button);color:var(--button-text);text-decoration:none;border:1px solid var(--button);font:600 13px/1.2 var(--font-body);letter-spacing:.12em;text-transform:uppercase;text-align:center}
+.btn.ghost{background:transparent;color:var(--text);border-color:var(--border)}
+.btn[aria-disabled="true"]{opacity:.45;cursor:not-allowed;pointer-events:none}
+.dl{font:600 11px/1.4 var(--font-body);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border:0;border-bottom:1px solid var(--accent);color:var(--title);white-space:nowrap;background:none;padding:0 0 2px}
+.dark .dl{color:var(--on-dark)}
+.dl:hover{color:var(--accent)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.reveal.visible{opacity:1;transform:none}
+
+/* ---------- documentos ---------- */
+.docs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.doc{background:var(--bg);padding:30px 26px;display:flex;flex-direction:column;gap:10px;min-height:280px}
+.doc .n{font:400 34px/1 var(--font-title);color:var(--accent)}
+.doc h3{font-size:24px;margin:6px 0 0}
+.doc p{font-size:15px;margin:0;flex:1}
+.doc.here{background:var(--dark);color:var(--on-dark)}.doc.here h3{color:var(--on-dark)}
+.doc .tag{font:600 11px/1.4 var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:var(--caption)}
+.doc.here .tag{color:color-mix(in srgb,var(--on-dark) 72%,transparent)}
+
+/* ---------- logomarca ---------- */
+.asset{display:flex;flex-direction:column;min-width:0}
+.asset-card{background:var(--bg);padding:36px;min-height:280px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line)}
+.soft .asset-card{background:var(--bg)}
+.asset-card img{max-height:200px;width:auto;max-width:100%;object-fit:contain}
+.asset-card.on-dark{background:var(--dark);border-color:var(--dark)}
+.asset-card.on-soft{background:var(--bg-secondary)}
+.asset-card.wide img{max-height:110px}
+.asset-row{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-top:12px;font-size:14px}
+.asset-row strong{display:block;font-size:15px;color:var(--title)}
+.dark .asset-row strong{color:var(--on-dark)}
+.logo-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
+.logo-grid .asset:nth-child(1),.logo-grid .asset:nth-child(2){grid-column:span 3}
+.logo-grid .asset:nth-child(n+3){grid-column:span 2}
+.measure{display:grid;grid-template-columns:1.2fr .8fr;gap:20px}
+.measure .card{display:flex;flex-direction:column}
+.clear-stage{flex:1;display:flex;align-items:center;justify-content:center;padding:30px 0;min-height:300px}
+.clear-box{position:relative;outline:1px dashed var(--accent);outline-offset:0;background:repeating-linear-gradient(45deg,color-mix(in srgb,var(--accent) 10%,transparent) 0 6px,transparent 6px 12px)}
+.clear-box .inner{background:var(--bg);outline:1px solid color-mix(in srgb,var(--accent) 50%,transparent)}
+.clear-box img{display:block;height:var(--logo-h,150px);width:auto;max-width:none}
+.clear-box .x{position:absolute;font:600 12px/1 var(--font-body);color:var(--accent);letter-spacing:.06em}
+.clear-box .x.t{top:calc(var(--pad) / 2);left:50%;transform:translate(-50%,-50%)}
+.clear-box .x.l{left:calc(var(--pad) / 2);top:50%;transform:translate(-50%,-50%)}
+.min-stage{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;min-height:300px}
+.min-stage img{height:auto}
+.ruler{height:10px;border:1px solid var(--accent);border-top:0;position:relative}
+.ruler-label{font:600 12px/1 var(--font-body);color:var(--accent);letter-spacing:.06em}
+.bgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.bg-tile{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;padding:28px;position:relative;overflow:hidden;border:1px solid var(--line)}
+.bg-tile img.logo{position:relative;max-height:62%;max-width:72%;width:auto;object-fit:contain}
+.bg-tile img.photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bg-tile.photo:before{content:'';position:absolute;inset:0;z-index:1;background:color-mix(in srgb,var(--dark) 38%,transparent)}
+.bg-tile.photo img.logo{z-index:2}
+.wrong{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.wrong figure{margin:0}
+.wrong .tile{aspect-ratio:1;display:flex;align-items:center;justify-content:center;background:var(--bg);border:1px solid var(--line);position:relative;overflow:hidden;padding:18px}
+.wrong .tile img{max-width:62%;max-height:62%;object-fit:contain}
+.wrong .tile:after{content:'×';position:absolute;top:8px;right:12px;font:400 30px/1 var(--font-body);color:var(--accent)}
+.wrong .stretch img{transform:scaleX(1.55) scaleY(.8)}
+.wrong .rotate img{transform:rotate(-16deg)}
+.wrong .recolor img{filter:hue-rotate(150deg) saturate(2.4)}
+.wrong .low{background:var(--dark)}
+.wrong .low img{opacity:.9}
+.wrong .effect img{filter:drop-shadow(6px 8px 0 var(--accent)) blur(.4px)}
+.wrong figcaption,.figcap{font-size:14px;padding-top:10px}
+.wrong figcaption strong{display:block;color:var(--accent);font:600 11px/1.5 var(--font-body);letter-spacing:.14em;text-transform:uppercase}
+
+/* ---------- assinatura ---------- */
+.sig-stage{background:var(--bg);border:1px solid var(--line);padding:44px 36px;min-height:260px;display:flex;align-items:center;justify-content:center}
+.sig-a{display:flex;align-items:center;gap:26px;flex-wrap:wrap;justify-content:center}
+.sig-a img{height:96px;width:auto}
+.sig-a .bar{width:1px;align-self:stretch;background:var(--border)}
+.sig-text .name{font:400 30px/1.15 var(--font-title);color:var(--title)}
+html[data-estilo="manuscrita"] .sig-text .name{font-size:40px}
+.sig-text .prof{font-size:17px;margin-top:6px}
+.sig-text .reg{font:600 12px/1.5 var(--font-body);letter-spacing:.16em;text-transform:uppercase;color:var(--caption);margin-top:8px}
+
+/* ---------- cores ---------- */
+.palette{display:grid;grid-template-columns:repeat(var(--cols,4),minmax(0,1fr));gap:12px}
+.swatch{min-height:220px;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;padding:18px;border:0;text-align:left;position:relative;transition:transform .25s;box-shadow:inset 0 0 0 1px var(--line)}
+.swatch:hover{transform:translateY(-4px)}
+.swatch strong{font:400 22px/1.15 var(--font-title)}
+html[data-estilo="manuscrita"] .swatch strong{font-family:var(--font-body);font-weight:700;font-size:18px}
+.swatch .hex{font-size:14px;letter-spacing:.06em}
+.swatch .use{font-size:13px;line-height:1.45;opacity:.85;margin-top:6px}
+.swatch .role{position:absolute;top:14px;left:18px;font:600 10px/1.4 var(--font-body);letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+.swatch .copy{position:absolute;top:14px;right:16px;font:600 10px/1.4 var(--font-body);letter-spacing:.14em;text-transform:uppercase;opacity:0;transition:opacity .2s}
+.swatch:hover .copy,.swatch:focus-visible .copy{opacity:.85}
+.combos{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.combo{padding:22px;min-height:132px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:inset 0 0 0 1px var(--line)}
+.combo b{font:400 30px/1 var(--font-title)}
+.combo span{font-size:13px}
+.combo-fig{margin:0}.combo-fig .combo{min-height:110px}.combo-fig figcaption{font-size:13px;padding-top:10px}
+.combo.bad{position:relative}
+.combo.bad:after{content:'×';position:absolute;top:10px;right:14px;font:400 26px/1 var(--font-body)}
+.contrast{width:100%;min-width:640px;border-collapse:collapse;font-size:15px}
+.contrast td,.alts td,.alts th{overflow-wrap:normal}
+.contrast th,.contrast td{padding:12px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+.contrast th{font:600 10px/1.4 var(--font-body);letter-spacing:.2em;text-transform:uppercase;color:var(--caption)}
+.chip{display:inline-flex;align-items:center;justify-content:center;width:108px;height:42px;font:400 21px var(--font-title);box-shadow:inset 0 0 0 1px var(--line)}
+.ok{font-weight:600;color:var(--title)}.warn{font-weight:600;color:var(--accent)}
+.scroll-x{overflow-x:auto}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,30px);background:var(--dark);color:var(--on-dark);padding:12px 22px;font-size:14px;letter-spacing:.04em;opacity:0;transition:.3s;z-index:60;pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- tipografia ---------- */
+.type-demo{padding:42px;background:var(--bg);border:1px solid var(--line);min-width:0}
+.type-demo .big{font:400 clamp(64px,8vw,120px)/1 var(--font-title);color:var(--title);margin:14px 0 6px}
+.type-demo.body .big{font-family:var(--font-body)}
+.type-demo .fname{font:400 26px/1.2 var(--font-title);color:var(--title);margin-bottom:22px}
+.type-demo.body .fname{font-family:var(--font-body)}
+html[data-estilo="manuscrita"] .type-demo .fname{font-family:var(--font-body);font-weight:700;font-size:20px}
+.type-scale>div{padding:13px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;gap:16px;min-width:0}
+.type-scale small{font:600 10px/1.4 var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:var(--caption);white-space:nowrap}
+.hier{border:1px solid var(--line);background:var(--bg)}
+.hier>div{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:20px 28px;border-top:1px solid var(--line);align-items:baseline}
+.hier>div:first-child{border-top:0}
+.hier .k{font:600 10px/1.5 var(--font-body);letter-spacing:.16em;text-transform:uppercase;color:var(--caption)}
+.hier .k span{display:block;letter-spacing:.04em;text-transform:none;font-weight:400;font-size:12px;margin-top:2px}
+.h-title{font:400 clamp(34px,4vw,52px)/1.1 var(--font-title);color:var(--title)}
+.h-sub{font:700 clamp(20px,2vw,24px)/1.3 var(--font-title);color:var(--title)}
+html[data-estilo="manuscrita"] .h-sub{font-family:var(--font-body)}
+.h-body{font:400 17px/1.7 var(--font-body)}
+.h-quote{font:400 19px/1.6 var(--font-body);border-left:2px solid var(--accent);padding-left:18px}
+html[data-italico="sim"] .h-quote{font-style:italic}
+.h-cap{font:400 13px/1.5 var(--font-body);color:var(--caption);letter-spacing:.03em}
+.alts{width:100%;min-width:380px;border-collapse:collapse;font-size:15px;background:var(--bg);border:1px solid var(--line)}
+.alts th,.alts td{padding:14px 18px;border-bottom:1px solid var(--line);text-align:left}
+.alts th{font:600 10px/1.4 var(--font-body);letter-spacing:.18em;text-transform:uppercase;color:var(--caption)}
+
+/* ---------- ícones, grafismos, texturas, fotos ---------- */
+.icons{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;max-width:calc(var(--n,4) * 296px)}
+.icon-card{border:1px solid var(--line);background:var(--bg);padding:28px 22px 20px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px}
+.icon-card svg,.icon-card img{width:84px;height:84px;color:var(--title);object-fit:contain}
+.icon-card .label{font-size:15px}
+.icon-card .dls{display:flex;gap:16px}
+.graphic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.graphic-grid.n2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.graphic-grid.n1{grid-template-columns:minmax(0,1fr)}
+.graphic-grid figure,.texture-grid figure,.mocks figure{margin:0;min-width:0}
+.g-frame{background:var(--bg);border:1px solid var(--line);height:300px;display:flex;align-items:center;justify-content:center;padding:30px}
+.g-frame img{max-height:100%;max-width:100%;object-fit:contain}
+figcaption{font-size:14px;padding-top:12px}
+figcaption strong{display:block;font-size:16px;color:var(--title);font-weight:600}
+.dark figcaption strong{color:var(--on-dark)}
+.fig-row{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.texture-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.texture-grid.n4{grid-template-columns:repeat(2,minmax(0,1fr))}
+.texture-grid .t-img{aspect-ratio:16/10;width:100%;object-fit:cover;border:1px solid var(--line)}
+.texture-grid.n4 .t-img{aspect-ratio:16/8}
+.t-badge{display:inline-block;font:600 10px/1.4 var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+.photo-grid{display:grid;grid-template-columns:1.05fr 1fr 1fr;grid-auto-rows:290px;gap:14px}
+.photo-grid figure{margin:0;position:relative;overflow:hidden}
+.photo-grid img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.photo-grid figure:hover img{transform:scale(1.03)}
+.photo-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 12px;color:#fff;background:linear-gradient(transparent,color-mix(in srgb,var(--dark) 82%,transparent));font-size:13px}
+.photo-grid .tall{grid-row:span 2}
+.photo-grid .wide{grid-column:span 2}
+
+/* ---------- composição ---------- */
+.compo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.comp{aspect-ratio:4/5;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:30px;background-size:cover;background-position:center;border:1px solid var(--line)}
+.comp>*{position:relative;z-index:2}
+.comp:before{content:'';position:absolute;inset:0;z-index:1}
+.comp.light{color:var(--text)}
+.comp.light:before{background:color-mix(in srgb,var(--bg) 40%,transparent)}
+.comp.deep{color:var(--on-dark)}
+.comp.deep:before{background:color-mix(in srgb,var(--dark) 55%,transparent)}
+.comp .phrase{font:400 clamp(24px,2.3vw,34px)/1.15 var(--font-title);color:var(--title);max-width:92%;margin:0}
+.comp.deep .phrase{color:var(--on-dark)}
+.comp .graf{position:absolute;z-index:1;right:-12%;bottom:8%;width:72%;opacity:.95;pointer-events:none}
+.comp .sig{height:34px;width:auto;align-self:flex-start}
+.comp .rule{width:56px;height:2px;background:var(--accent);margin:18px 0}
+.comp.split{padding:0;display:grid;grid-template-rows:55% 45%}
+.comp.split:before{display:none}
+.comp.split img.ph{width:100%;height:100%;object-fit:cover}
+.comp.split .panel{background:var(--bg-secondary);padding:24px 26px;display:flex;flex-direction:column;justify-content:space-between}
+.comp.split .phrase{font-size:clamp(21px,1.9vw,27px)}
+.comp .mini-btn{align-self:flex-start;padding:9px 16px;background:var(--button);color:var(--button-text);font:600 10px/1.2 var(--font-body);letter-spacing:.14em;text-transform:uppercase}
+
+/* ---------- aplicações ---------- */
+.mocks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.mocks .m-img{width:100%;aspect-ratio:1;object-fit:cover;border:1px solid var(--line)}
+.profile{display:flex;align-items:center;gap:22px}
+.avatar{width:108px;height:108px;border-radius:50%;background:var(--bg-secondary);display:grid;place-items:center;flex:none;border:1px solid var(--line);overflow:hidden}
+.avatar img{width:62%;height:62%;object-fit:contain}
+.profile strong{font:400 24px/1.2 var(--font-title);color:var(--title);display:block}
+
+/* ---------- checklist ---------- */
+.checklist{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.checklist li{border-bottom:1px solid var(--line)}
+.checklist button{width:100%;display:grid;grid-template-columns:48px 1fr;gap:18px;align-items:center;text-align:left;background:none;border:0;padding:18px 4px;color:inherit;font-size:17px}
+.checklist .box{width:28px;height:28px;border:1px solid var(--border);display:grid;place-items:center;font-size:16px;color:var(--button-text);transition:.2s}
+.checklist .n{font:400 13px var(--font-body);color:var(--caption);display:block}
+.checklist [aria-pressed="true"] .box{background:var(--button);border-color:var(--button)}
+.checklist [aria-pressed="true"] .box:after{content:'✓'}
+.checklist .pro{color:var(--accent);font:600 10px/1.4 var(--font-body);letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:2px}
+
+/* ---------- marca em uma tela ---------- */
+.screen-wrap{display:grid;grid-template-columns:.75fr 1.25fr;gap:7vw;align-items:center}
+.phone{width:min(100%,330px);margin:auto;border-radius:34px;padding:12px;background:var(--dark);box-shadow:0 30px 70px color-mix(in srgb,var(--dark) 30%,transparent)}
+.phone img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:24px;background:var(--bg-secondary)}
+
+/* ---------- arquivos ---------- */
+.files{border-top:1px solid var(--line)}
+.file-group{display:grid;grid-template-columns:240px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.file-group h3{font-size:22px}
+.file-group p{margin:4px 0 0;font-size:14px;color:var(--caption)}
+.file-list{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center}
+
+/* ---------- fechamento e validação ---------- */
+.closing{text-align:center;padding:120px 24px}
+.closing .avatar{width:120px;height:120px;margin:0 auto 32px;background:var(--bg);border:0}
+.closing .statement{margin:0 auto;max-width:820px}
+.decision .wrap{max-width:820px}
+.decision h2{font-size:clamp(34px,4.4vw,56px);margin-bottom:20px}
+.decision .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.notice{font-size:14px;margin-top:18px;color:var(--caption)}
+.footer{padding:44px 0;background:var(--dark);color:var(--on-dark);font-size:13px;border-top:1px solid var(--line-dark)}
+.footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.footer .via{display:flex;align-items:center;gap:16px}
+.footer .via img{width:130px;height:auto}
+.error{padding:24px;margin:calc(var(--top-h) + 40px) 24px 0;background:var(--bg-secondary)}
+
+/* ---------- responsivo ---------- */
+@media(max-width:1000px){
+  .palette{grid-template-columns:repeat(min(var(--cols,4),4),minmax(0,1fr))}
+  .docs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid4,.wrong{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .logo-grid .asset:nth-child(n){grid-column:span 3}
+  .logo-grid .asset:nth-child(5){grid-column:span 6}
+  .compo,.mocks{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .compo .comp:nth-child(3),.mocks figure:nth-child(3){grid-column:span 2;aspect-ratio:16/9}
+  .mocks figure:nth-child(3) .m-img{aspect-ratio:16/9}
+  .screen-wrap{grid-template-columns:1fr}
+}
+@media(max-width:760px){
+  :root{--top-h:68px}
+  body{font-size:16px}
+  .wrap{width:calc(100% - 32px)}
+  .top-inner{gap:16px}.top-logo img{height:34px;max-width:140px}
+  .nav{gap:18px}.nav a{font-size:13px}
+  .section{padding:76px 0}
+  .section-head{grid-template-columns:1fr;gap:12px;margin-bottom:40px}
+  .hero{padding-top:calc(var(--top-h) + 70px);align-items:flex-start}
+  .hero-img{object-position:68% center}
+  .hero:before{background:color-mix(in srgb,var(--bg) 70%,transparent)}
+  .hero-meta{margin-top:44px;gap:16px}.hero-meta span{min-width:130px}
+  .grid2,.grid3,.measure,.bgs,.graphic-grid,.graphic-grid.n2,.texture-grid,.texture-grid.n4,.screen-wrap{grid-template-columns:minmax(0,1fr)}
+  .logo-grid{grid-template-columns:minmax(0,1fr)}.logo-grid .asset:nth-child(n){grid-column:auto}
+  .photo-grid{grid-template-columns:1fr 1fr;grid-auto-rows:200px}
+  .photo-grid .tall{grid-row:span 2}
+  .photo-grid .wide{grid-column:span 2}
+  .compo,.mocks{grid-template-columns:minmax(0,1fr)}
+  .compo .comp:nth-child(3){grid-column:auto;aspect-ratio:4/5}
+  .mocks figure:nth-child(3){grid-column:auto}.mocks figure:nth-child(3) .m-img{aspect-ratio:1}
+  .hier>div{grid-template-columns:1fr;gap:6px;padding:18px 20px}
+  .file-group{grid-template-columns:1fr;gap:10px}
+  .card,.type-demo{padding:24px}
+  .asset-card{min-height:220px;padding:26px}
+  .g-frame{height:240px}
+  .chip{width:76px}
+  .footer .wrap{display:block}.footer .via{margin-bottom:14px}
+}
+@media(max-width:470px){
+  .docs,.grid4{grid-template-columns:minmax(0,1fr)}
+  .doc{min-height:0}
+  .palette,.combos{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .swatch{min-height:180px;padding:14px}.swatch strong{font-size:18px}
+  .photo-grid{grid-template-columns:1fr;grid-auto-rows:240px}
+  .photo-grid .tall{grid-row:span 2}.photo-grid .wide{grid-column:auto}
+  .hero-meta span{min-width:110px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.swatch,.photo-grid img{transition:none}}
+@media print{.top,.toast{display:none}.reveal{opacity:1;transform:none}.section{padding:48px 0;break-inside:avoid}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top">
+  <div class="modebar" id="mode-label"></div>
+  <div class="wrap top-inner">
+    <a class="top-logo" href="#sec-01" aria-label="Início"><img data-asset="logoSecundaria" alt=""></a>
+    <nav class="nav" id="nav" aria-label="Navegação do brand book"></nav>
+  </div>
+</header>
+<div id="fatal" class="error" role="alert" hidden></div>
+<main id="conteudo">
+
+<!-- 01 CAPA -->
+<section id="sec-01" class="hero" aria-label="Capa">
+  <img class="hero-img" data-asset="cover" alt="" aria-hidden="true">
+  <div class="wrap hero-content">
+    <span class="eyebrow">Brand Book</span>
+    <h1 data-text="texts.cover.title" data-fallback="brandName"></h1>
+    <p class="intro" data-text="texts.cover.intro"></p>
+    <div class="hero-meta"><span data-text="brandName"></span><span data-text="specialty"></span><span id="hero-version"></span></div>
+    <div class="hero-sign"><img data-asset="viaLogoLight" alt="via.digital"><small>Estratégia, identidade e presença digital</small></div>
+  </div>
+</section>
+
+<!-- 02 QUATRO DOCUMENTOS -->
+<section id="sec-02" class="section" data-nav="Documentos"><div class="wrap">
+  <div class="section-head"><div class="index"><span class="num"></span><small>Sua marca</small></div><div><h2>Sua marca em<br>quatro documentos</h2><p>Cada etapa gerou um documento com um papel próprio. Este brand book reúne as decisões aprovadas e mostra como usar a sua marca no dia a dia.</p></div></div>
+  <div class="docs reveal">
+    <article class="doc"><span class="n">01</span><h3>Estudo Conceitual</h3><span class="tag">A estratégia</span><p>Define a essência, o posicionamento e a direção criativa da marca.</p><a class="dl" data-link="estudo" href="#">Abrir o estudo</a></article>
+    <article class="doc"><span class="n">02</span><h3>Logomarca</h3><span class="tag">A criação</span><p>Apresenta a logomarca, as versões, a paleta e as fontes aprovadas.</p><a class="dl" data-link="logomarca" href="#">Abrir a apresentação</a></article>
+    <article class="doc"><span class="n">03</span><h3>Identidade Verbal</h3><span class="tag">A comunicação</span><p>Reúne mensagens, narrativa, linguagem, textos e orientações de atendimento.</p><a class="dl" data-link="identidadeVerbal" href="#">Ler a Identidade Verbal</a></article>
+    <article class="doc here"><span class="n">04</span><h3>Brand Book</h3><span class="tag">O sistema de identidade</span><p>Consolida as decisões, completa o sistema visual e ensina a aplicá-lo.</p><span class="tag">Você está aqui</span></article>
+  </div>
+</div></section>
+
+<!-- 03 COMO USAR -->
+<section id="sec-03" class="section soft"><div class="wrap">
+  <div class="section-head"><div class="index"><span class="num"></span><small>Como usar</small></div><div><h2>Como usar<br>este guia</h2></div></div>
+  <div class="grid3 reveal">
+    <div class="card"><span class="eyebrow">Para consultar</span><h3>Antes de criar</h3><p>Volte aqui sempre que for criar um post, um material ou uma apresentação. O menu no topo leva direto a cada parte.</p></div>
+    <div class="card"><span class="eyebrow">Para compartilhar</span><h3>Com quem cria por você</h3><p>Envie o link deste guia para designers, agências, gráficas e fornecedores. Ele mostra o que usar e o que evitar.</p></div>
+    <div class="card"><span class="eyebrow">Para baixar</span><h3>Arquivos prontos</h3><p>Logos, grafismos, texturas e a sua marca em uma tela estão na parte Arquivos da marca, no fim deste guia.</p></div>
+  </div>
+</div></section>
+
+<!-- 04 ESSÊNCIA -->
+<section id="sec-04" class="section" data-nav="Essência"><div class="wrap">
+  <div class="section-head"><div class="index"><span class="num"></span><small>Essência</small></div><div><h2 data-text="texts.essence.title" data-fallback-text="Essência e personalidade"></h2><p data-text="texts.essence.intro"></p></div></div>
+  <div class="grid2 reveal">
+    <article class="card"><span class="eyebrow">Essência</span><h3 data-text="texts.essence.essence.title"></h3><p data-text="texts.essence.essence.text"></p></article>
+    <article class="card"><span class="eyebrow">Propósito</span><h3 data-text="texts.essence.purpose.title"></h3><p data-text="texts.essence.purpose.text"></p></article>
+  </div>
+  <div class="sub">Valores</div>
+  <div class="values reveal" id="values"></div>
+  <div class="sub">Personalidade</div>
+  <div class="reveal" id="personality"></div>
+</div></section>
+
+<!-- 05 POSICIONAMENTO E MENSAGENS -->
+<section id="sec-05" class="section dark textured" data-texture="dark"><div class="wrap">
+  <div class="section-head"><div class="index"><span class="num"></span><small>Posicionamento</small></div><div><h2 data-text="texts.positioning.title" data-fallback-text="Posicionamento e mensagens"></h2></div></div>
+  <p class="statement reveal" style="font-size:32px;font-weight:300" data-text="texts.positioning.statement"></p>
+  <div class="sub">Mensagens essenciais</div>
+  <div class="grid3 reveal" id="messages"></div>
+  <div class="card reveal" id="tagline-card" style="margin-top:24px"><span class="eyebrow">Assinatura verbal</span><p class="statement" style="font-size:28px" data-text="texts.positioning.tagline"></p></div>
+</div></section>
+
+<!-- 06 TOM DE VOZ -->
+<section id="sec-06" class="section" data-nav="Voz"><div class="wrap">
+  <div class="section-head"><div class="index"><span class="num"></span><small>Tom de voz</small></div><div><h2 data-text="texts.voice.title" data-fallback-text="Tom de voz"></h2><p data-text="texts.voice.intro"></p></div></div>
+  <div class="grid3 reveal" id="voice-attrs"></div>
+  <div class="grid2 reveal" style="margin-top:24px">
+    <article class="card"><h3>Como escrever</h3><ul class="rules" id="voice-do"></ul></article>
+    <article class="card"><h3>Como não escrever</h3><ul class="rules" id="voice-dont"></ul></article>
+  </div>
+</div></section>
+
+<!-- 07 PALAVRAS -->
+<section id="sec-07" class="section soft"><div class="wrap">
+  <div class="section-head"><div class="index"><span class="num"></span><small>Palavras</small></div><div><h2 data-text="texts.words.title" data-fallback-text="Palavras da marca"></h2><p>Um resumo do vocabulário. A lista completa, com explicações e substituições, está na Identidade Verbal.</p></div></div>
+  <div class="grid2 reveal">
+    <article class="card"><span class="eyebrow">Usar</span><div id="words-use"></div></article>
+    <article class="card"><span class="eyebrow">Evitar</span><div id="words-avoid"></div></article>
+  </div>
+  <p style="margin-top:32px"><a class="btn" data-link="identidadeVerbal" href="#">Ler a Identidade Verbal completa</a></p>
+</div></section>
+
+<!-- 08 LOGOMARCA -->
+<section id="sec-08" class="section" data-nav="Logomarca"><div class="wrap">
+  <div class="section-head"><div class="index"><span class="num"></span><small>Logomarca</small></div><div><h2 data-text="texts.logo.title" data-fallback-text="Logomarca"></h2><p data-text="texts.logo.intro"></p></div></div>
+  <div class="logo-grid">
+    <div class="asset reveal"><div class="asset-card"><img data-asset="logoPrincipal" alt=""></div><div class="asset-row"><span><strong>Principal</strong>Assinatura prioritária, em fundos claros</span><a class="dl" data-download="logoPrincipal" href="#" download>Baixar PNG</a></div></div>
+    <div class="asset reveal"><div class="asset-card on-dark"><img data-asset="logoFundoEscuro" alt=""></div><div class="asset-row"><span><strong>Fundo escuro</strong>Para fundos escuros e fotos escuras</span><a class="dl" data-download="logoFundoEscuro" href="#" download>Baixar PNG</a></div></div>
+    <div class="asset reveal"><div class="asset-card wide"><img data-asset="logoSecundaria" alt=""></div><div class="asset-row"><span><strong>Secundária</strong>Cabeçalhos, rodapés e espaços baixos</span><a class="dl" data-download="logoSecundaria" href="#" download>Baixar PNG</a></div></div>
+    <div class="asset reveal"><div class="asset-card"><img data-asset="logoMono" alt=""></div><div class="asset-row"><span><strong>Uma cor</strong>Carimbos, gravações e impressão em uma cor</span><a class="dl" data-download="logoMono" href="#" download>Baixar PNG</a></div></div>
+    <div class="asset reveal"><div class="asset-card on-soft"><img data-asset="simbolo" alt=""></div><div class="asset-row"><span><strong>Símbolo</strong>Avatar, favicon e formatos pequenos</span><a class="dl" data-download="simbolo" href="#" download>Baixar PNG</a></div></div>
+  </div>
+
+  <div class="sub">Área de proteção e tamanho mínimo</div>
+  <div class="measure reveal">
+    <div class="card"><h3>Área de proteção</h3><p class="small">Nenhum texto, borda ou imagem entra no espaço marcado em volta da logo. A medida <strong>x</strong> é <span id="clear-label"></span> da altura da logo.</p>
+      <div class="clear-stage"><div class="clear-box" id="clear-box"><span class="x t">x</span><span class="x l">x</span><div class="inner"><img data-asset="logoPrincipal" alt=""></div></div></div></div>
+    <div class="card"><h3>Tamanho mínimo</h3><p class="small">Abaixo desta largura, a logo perde a leitura. Em espaços menores, use o símbolo.</p>
+      <div class="min-stage"><img data-asset="logoPrincipal" id="min-logo" alt=""><div class="ruler" id="min-ruler"></div><span class="ruler-label" id="min-label"></span></div></div>
+  </div>
+
+  <div class="sub">Fundos</div>
+  <div class="bgs reveal">
+    <figure style="margin:0"><div class="bg-tile" style="background:var(--bg)"><img class="logo" data-asset="logoPrincipal" alt=""></div><figcaption><strong>Fundo claro</strong>Versão principal.</figcaption></figure>
+    <figure style="margin:0"><div class="bg-tile" style="background:var(--dark);border-color:var(--dark)"><img class="logo" data-asset="logoFundoEscuro" alt=""></div><figcaption><strong>Fundo escuro</strong>Versão para fundo escuro.</figcaption></figure>
+    <figure style="margin:0" id="bg-photo"><div class="bg-tile photo"><img class="photo" data-asset="logoPhotoBg" alt=""><img class="logo" data-asset="logoFundoEscuro" alt=""></div><figcaption><strong>Sobre foto</strong>Só em áreas calmas e escuras da imagem.</figcaption></figure>
+  </div>
+
+  <div class="sub">Usos incorretos</div>
+  <div class="wrong reveal">
+    <figure><div class="tile stretch"><img data-asset="logoPrincipal" alt=""></div><figcaption><strong>Não fazer</strong>Esticar ou achatar</figcaption></figure>
+    <figure><div class="tile rotate"><img data-asset="logoPrincipal" alt=""></div><figcaption><strong>Não fazer</strong>Girar ou inclinar</figcaption></figure>
+    <figure><div class="tile recolor"><img data-asset="logoPrincipal" alt=""></div><figcaption><strong>Não fazer</strong>Trocar as cores</figcaption></figure>
+    <figure><div class="tile low"><img data-asset="logoPrincipal" alt=""></div><figcaption><strong>Não fazer</strong>Usar sem contraste</figcaption></figure>
+  </div>
+  <div class="grid2 reveal" style="margin-top:28px">
+    <div class="card"><h3>Usar assim</h3><ul class="rules"><li>Use a versão principal em fundos claros.</li><li>Use a versão para fundo escuro em fundos escuros.</li><li>Use a secundária em cabeçalhos, rodapés e espaços baixos.</li><li>Use o símbolo sozinho quando o nome já estiver presente ou em formatos pequenos.</li><li>Respeite sempre a área de proteção.</li></ul></div>
+    <div class="card"><h3>Evitar</h3><ul class="rules"><li>Distorcer, girar ou mudar as proporções.</li><li>Trocar as cores ou aplicar degradês.</li><li>Colocar sobre fotos agitadas, sem uma área calma.</li><li>Adicionar sombras, contornos ou efeitos.</li><li>Redesenhar, recortar ou separar os elementos.</li></ul></div>
+  </div>
+</div></section>
+
+<!-- 09 ASSINATURA E IDENTIFICAÇÃO -->
+<section id="sec-09" class="section soft"><div class="wrap">
+  <div class="section-head"><div class="index"><span class="num"></span><small>Identificação</small></div><div><h2>Assinatura e<br>identificação profissional</h2><p>A identificação acompanha a logo, mas não faz parte dela. Use estas composições em rodapés, assinaturas de e-mail, receituários e materiais impressos.</p></div></div>
+  <div class="grid2 reveal">
+    <figure style="margin:0"><div class="sig-stage"><div class="sig-a"><img data-asset="simbolo" alt=""><span class="bar" aria-hidden="true"></span><div class="sig-text" data-sig></div></div></div><figcaption><strong>Com o símbolo</strong>Para rodapés, cartões e documentos.</figcaption></figure>
+    <figure style="margin:0"><div class="sig-stage"><div class="sig-text" data-sig></div></div><figcaption><strong>Só texto</strong>Para assinatura de e-mail, legendas e textos.</figcaption></figure>
+  </div>
+  <div class="card reveal" style="margin-top:24px"><ul class="rules"><li>Nunca coloque a identificação dentro da logo nem mude a logo para encaixá-la.</li><li>Use o nome da marca na fonte de títulos e a profissão e o registro na fonte de textos.</li><li id="sig-rule-reg">O número do registro aparece sempre como está no conselho, sem abreviar.</li></ul></div>
+</div></section>
+
+<!-- 10 CORES -->
+<section id="sec-10" class="section" data-nav="Cores"><div class="wrap">
+  <div class="section-head"><div class="index"><span class="num"></span><small>Cores</small></div><div><h2 data-text="texts.colors.title" data-fallback-text="Cores"></h2><p data-text="texts.colors.intro"></p><p class="small muted">Clique numa cor para copiar o código.</p></div></div>
+  <div class="palette reveal" id="palette"></div>
+  <div class="sub">Combinações indicadas</div>
+  <div class="combos reveal" id="combos-good"></div>
+  <div class="sub" id="bad-title">Combinações a evitar</div>
+  <div class="combos reveal" id="combos-bad"></div>
+  <div class="sub">Contraste para leitura</div>
+  <div class="scroll-x reveal"><table class="contrast" id="contrast"><thead><tr><th>Exemplo</th><th>Combinação</th><th>Contraste</th><th>Uso</th></tr></thead><tbody></tbody></table></div>
+  <p class="small muted" style="margin-top:14px">Contraste calculado pelo padrão de acessibilidade WCAG. O código HEX é uma referência digital; para impressão, peça uma prova de cor à gráfica.</p>
+</div></section>
+
+<!-- 11 TIPOGRAFIA -->
+<section id="sec-11" class="section soft" data-nav="Tipografia"><div class="wrap">
+  <div class="section-head"><div class="index"><span class="num"></span><small>Tipografia</small></div><div><h2 data-text="texts.typography.title" data-fallback-text="Tipografia"></h2><p data-text="texts.typography.intro"></p></div></div>
+  <div class="grid2 reveal">
+    <div class="type-demo"><span class="eyebrow">Títulos e destaques</span><p class="big">Aa</p><p class="fname" id="font-title-name"></p>
+      <div class="type-scale"><div><span id="t-weights"></span><small>Pesos</small></div><div><span>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</span><small>Caracteres</small></div></div></div>
+    <div class="type-demo body"><span class="eyebrow">Textos, botões e legendas</span><p class="big">Aa</p><p class="fname" id="font-body-name"></p>
+      <div class="type-scale"><div><span id="b-weights"></span><small>Pesos</small></div><div><span>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</span><small>Caracteres</small></div></div></div>
+  </div>
+  <div class="sub">Hierarquia</div>
+  <div class="hier reveal">
+    <div><span class="k">Título<span>Fonte de títulos · 400</span></span><span class="h-title" data-text="brandName"></span></div>
+    <div><span class="k">Subtítulo<span id="sub-k">Fonte de títulos · 700</span></span><span class="h-sub" data-text="specialty"></span></div>
+    <div><span class="k">Corpo<span>Fonte de textos · 400 · entrelinha 1,6 a 1,7</span></span><span class="h-body">Uma marca se reconhece pela constância. Textos claros, com espaço para respirar, tornam cada mensagem mais fácil de ler.</span></div>
+    <div><span class="k">Citação<span id="quote-k"></span></span><span class="h-quote">“Cada detalhe comunica quem você é.”</span></div>
+    <div><span class="k">Legenda e botão<span>Fonte de textos · 400 e 600</span></span><span class="h-cap">Legenda de imagem · Saiba mais</span></div>
+  </div>
+  <div class="grid2 reveal" style="margin-top:24px">
+    <div class="card"><h3>Boas práticas</h3><ul class="rules" id="type-rules"></ul></div>
+    <div class="card"><h3>Quando a fonte não estiver disponível</h3><div class="scroll-x"><table class="alts" id="alts"><thead><tr><th>Onde</th><th>Títulos</th><th>Textos</th></tr></thead><tbody></tbody></table></div>
+      <p class="small muted" style="margin-top:14px">As duas fontes são gratuitas, com licença aberta (SIL Open Font License), e estão nos arquivos da marca.</p></div>
+  </div>
+</div></section>
+
+<!-- 12 ICONOGRAFIA -->
+<section id="sec-12" class="section"><div class="wrap">
+  <div class="section-head"><div class="index"><span class="num"></span><small>Ícones</small></div><div><h2 data-text="texts.icons.title" data-fallback-text="Iconografia"></h2><p data-text="texts.icons.intro"></p></div></div>
+  <div class="icons reveal" id="icons"></div>
+  <div class="card reveal" style="margin-top:24px"><ul class="rules"><li>Use os ícones sempre no estilo e nas cores mostrados aqui, sem misturar com ícones de outros estilos.</li><li>Mantenha o mesmo tamanho para ícones lado a lado.</li><li>Use ícones para apoiar o texto, nunca para substituí-lo.</li></ul></div>
+</div></section>
+
+<!-- 13 GRAFISMOS -->
+<section id="sec-13" class="section soft" data-nav="Elementos"><div class="wrap">
+  <div class="section-head"><div class="index"><span class="num"></span><small>Grafismos</small></div><div><h2 data-text="texts.graphics.title" data-fallback-text="Grafismos"></h2><p data-text="texts.graphics.intro"></p></div></div>
+  <div class="graphic-grid reveal" id="graphics"></div>
+</div></section>
+
+<!-- 14 TEXTURAS -->
+<section id="sec-14" class="section"><div class="wrap">
+  <div class="section-head"><div class="index"><span class="num"></span><small>Texturas</small></div><div><h2 data-text="texts.textures.title" data-fallback-text="Texturas"></h2><p data-text="texts.textures.intro"></p></div></div>
+  <div class="texture-grid reveal" id="textures"></div>
+</div></section>
+
+<!-- 15 LINGUAGEM FOTOGRÁFICA -->
+<section id="sec-15" class="section soft" data-nav="Imagem"><div class="wrap">
+  <div class="section-head"><div class="index"><span class="num"></span><small>Fotografia</small></div><div><h2 data-text="texts.photography.title" data-fallback-text="Linguagem fotográfica"></h2><p data-text="texts.photography.intro"></p></div></div>
+  <div class="photo-grid reveal" id="photos"></div>
+  <div class="grid3 reveal" style="margin-top:28px">
+    <div class="card"><h3>Direção de imagem</h3><ul class="rules" id="photo-direction"></ul></div>
+    <div class="card"><h3>O que evitar</h3><ul class="rules" id="photo-avoid"></ul></div>
+    <div class="card"><h3>Imagens feitas por IA</h3><ul class="rules" id="photo-ai"></ul></div>
+  </div>
+  <div class="card solid reveal" id="photo-guide" style="margin-top:24px"><span class="eyebrow">Guia para fazer suas fotos</span><h3>Fotos boas com o celular</h3><ul class="rules" id="photo-guide-list"></ul></div>
+</div></section>
+
+<!-- 16 COMPOSIÇÃO -->
+<section id="sec-16" class="section"><div class="wrap">
+  <div class="section-head"><div class="index"><span class="num"></span><small>Composição</small></div><div><h2 data-text="texts.composition.title" data-fallback-text="Princípios de composição"></h2><p data-text="texts.composition.intro"></p></div></div>
+  <div class="grid4 reveal" id="principles"></div>
+  <div class="sub">Exemplos com os elementos da marca</div>
+  <div class="compo reveal" id="compo"></div>
+  <p class="small muted" style="margin-top:14px">Exemplos de linguagem, não peças finais.</p>
+</div></section>
+
+<!-- 17 COMUNICAÇÃO RESPONSÁVEL -->
+<section id="sec-17" class="section dark textured" data-texture="dark" data-nav="Regras"><div class="wrap">
+  <div class="section-head"><div class="index"><span class="num"></span><small>Cuidados</small></div><div><h2>Comunicação responsável<br>e regras profissionais</h2><p data-text="texts.responsibility.intro"></p></div></div>
+  <div class="grid2 reveal">
+    <div class="card" id="resp-pro-card"><span class="eyebrow" id="resp-pro-label">Da sua profissão</span><h3>O que as regras pedem</h3><ul class="rules" id="resp-pro"></ul></div>
+    <div class="card"><span class="eyebrow">Para todos</span><h3>Cuidados gerais</h3><ul class="rules" id="resp-general"></ul></div>
+  </div>
+  <p class="small muted reveal" style="margin-top:20px"><span data-text="texts.responsibility.source"></span> Estas orientações não substituem a consulta ao seu conselho nem uma revisão jurídica.</p>
+</div></section>
+
+<!-- 18 ACESSIBILIDADE -->
+<section id="sec-18" class="section soft"><div class="wrap">
+  <div class="section-head"><div class="index"><span class="num"></span><small>Acessibilidade</small></div><div><h2>Acessibilidade</h2><p>Uma marca acessível chega a mais pessoas. Estes cuidados valem para todas as peças, digitais e impressas.</p></div></div>
+  <div class="grid4 reveal">
+    <div class="card"><span class="eyebrow">Contraste</span><h3>Texto legível</h3><p>Use texto sobre fundo com contraste mínimo de 4,5 para 1. As combinações aprovadas estão na parte Cores.</p></div>
+    <div class="card"><span class="eyebrow">Tamanho</span><h3>Letras confortáveis</h3><p>No digital, textos com 16 px ou mais. Em impressos, 9 pt ou mais. Evite textos longos em letras maiúsculas.</p></div>
+    <div class="card"><span class="eyebrow">Imagens</span><h3>Descreva as imagens</h3><p>Escreva um texto alternativo para cada imagem publicada, dizendo o que ela mostra.</p></div>
+    <div class="card"><span class="eyebrow">Clareza</span><h3>Informação por inteiro</h3><p>Não use só a cor para passar uma informação. Combine cor, texto e ícone.</p></div>
+  </div>
+  <p class="small muted reveal" id="a11y-summary" style="margin-top:20px"></p>
+</div></section>
+
+<!-- 19 APLICAÇÕES -->
+<section id="sec-19" class="section" data-nav="Aplicações"><div class="wrap">
+  <div class="section-head"><div class="index"><span class="num"></span><small>Aplicações</small></div><div><h2 data-text="texts.applications.title" data-fallback-text="Aplicações"></h2><p data-text="texts.applications.intro"></p></div></div>
+  <div class="mocks reveal" id="mocks"></div>
+  <div class="grid2 reveal" style="margin-top:26px">
+    <div class="card"><span class="eyebrow">Perfil · redes e WhatsApp</span><div class="profile" style="margin-top:16px"><div class="avatar"><img data-asset="simbolo" alt=""></div><div><strong data-text="brandName"></strong><span class="small" data-text="specialty"></span></div></div></div>
+    <div class="card"><span class="eyebrow">Boas práticas</span><ul class="rules" id="app-practices" style="margin-top:12px"></ul></div>
+  </div>
+</div></section>
+
+<!-- 20 CHECKLIST -->
+<section id="sec-20" class="section soft"><div class="wrap">
+  <div class="section-head"><div class="index"><span class="num"></span><small>Checklist</small></div><div><h2>Antes de publicar</h2><p>Confira estes pontos antes de publicar ou enviar qualquer material. Toque em cada item para marcar.</p></div></div>
+  <ul class="checklist reveal" id="checklist"></ul>
+</div></section>
+
+<!-- 21 MARCA EM UMA TELA -->
+<section id="sec-21" class="section"><div class="wrap">
+  <div class="screen-wrap">
+    <div class="phone reveal"><img data-asset="marcaTela" alt="Resumo da marca em uma tela"></div>
+    <div class="reveal">
+      <div class="section-head" style="grid-template-columns:1fr;margin-bottom:28px"><div class="index"><span class="num"></span><small>Referência rápida</small></div><div><h2>Sua marca<br>em uma tela</h2></div></div>
+      <p class="lead">Logo, cores, fontes, tom de voz e assinatura numa imagem só. Guarde no celular e use como consulta rápida, ou envie para quem for criar algo para você.</p>
+      <p style="margin-top:28px"><a class="btn" data-download="marcaTela" href="#" download>Baixar imagem</a></p>
+    </div>
+  </div>
+</div></section>
+
+<!-- 22 ARQUIVOS -->
+<section id="sec-22" class="section soft" data-nav="Arquivos"><div class="wrap">
+  <div class="section-head"><div class="index"><span class="num"></span><small>Arquivos</small></div><div><h2>Arquivos da marca</h2><p>Todos os arquivos estão em PNG. A pasta completa também está no Google Drive.</p></div></div>
+  <div class="files reveal" id="files"></div>
+</div></section>
+
+</main>
+<footer class="footer"><div class="wrap">
+  <div class="via"><img data-asset="viaLogoDark" alt="via.digital"><span>Estratégia, identidade e presença digital</span></div>
+  <span id="footer-note"></span>
+</div></footer>
+<div class="toast" role="status" aria-live="polite"></div>
+<noscript>Ative o JavaScript para carregar o conteúdo deste brand book.</noscript>
+
+<script id="brandbook-config" type="application/json">
+{
+  "mode": "client",
+  "clientName": "Deyvis Rocha",
+  "brandName": "Dr. Deyvis Rocha",
+  "specialty": "Médico Psiquiatra",
+  "clientRecordId": "",
+  "deliveryId": "",
+  "version": 1,
+  "completedAdjustmentRounds": 0,
+  "responseDeadline": "",
+  "fontGroup": "G01",
+  "fontPath": "fonts/",
+  "tokens": {
+    "--bg": "#F9F7F4",
+    "--bg-secondary": "#F4F0E8",
+    "--dark": "#5A6971",
+    "--on-dark": "#F9F7F4",
+    "--title": "#A95D42",
+    "--text": "#3D3D3C",
+    "--caption": "#5A6971",
+    "--accent": "#C3A16A",
+    "--border": "#B5B19E",
+    "--button": "#505B55",
+    "--button-text": "#F9F7F4"
+  },
+  "palette": [
+    {
+      "hex": "#5A6971",
+      "name": "Cinza-azulado (pietra serena)"
+    },
+    {
+      "hex": "#505B55",
+      "name": "Verde acinzentado"
+    },
+    {
+      "hex": "#A95D42",
+      "name": "Terracota"
+    },
+    {
+      "hex": "#C3A16A",
+      "name": "Ocre"
+    },
+    {
+      "hex": "#B5B19E",
+      "name": "Bege pedra"
+    },
+    {
+      "hex": "#F4F0E8",
+      "name": "Creme claro"
+    },
+    {
+      "hex": "#3D3D3C",
+      "name": "Quase-preto"
+    },
+    {
+      "hex": "#F9F7F4",
+      "name": "Branco quente"
+    }
+  ],
+  "logoRules": {
+    "clearSpace": 0.2,
+    "minWidth": 160,
+    "onPhoto": true
+  },
+  "signature": {
+    "name": "Dr. Deyvis Rocha",
+    "profession": "Médico psiquiatra",
+    "registry": "CRM-SP 127821 · RQE 105140"
+  },
+  "links": {
+    "estudo": "",
+    "logomarca": "",
+    "identidadeVerbal": "https://docs.google.com/document/d/17DGTQfdeq9UpEK-1WFxh96H5WPVHoue7XNnTwQ8AeQM/edit?usp=drive_link",
+    "driveFolder": ""
+  },
+  "urls": {
+    "approve": "",
+    "adjust": ""
+  },
+  "conditions": {
+    "photoGuide": true
+  },
+  "icons": [
+    [
+      "steps",
+      "Caminho e processo"
+    ],
+    [
+      "leaf",
+      "Crescimento e desenvolvimento"
+    ],
+    [
+      "stack",
+      "Conhecimento e cultura"
+    ],
+    [
+      "rings",
+      "Ciência e humanidade"
+    ],
+    [
+      "sun",
+      "Clareza e escuta"
+    ]
+  ],
+  "assets": {
+    "logoPrincipal": "assets/logo-principal.png",
+    "logoSecundaria": "assets/logo-secundaria.png",
+    "logoFundoEscuro": "assets/logo-fundo-escuro.png",
+    "logoMono": "assets/logo-mono.png",
+    "simbolo": "assets/simbolo.png",
+    "viaLogoLight": "assets/logo-viadigital-sem-marca-fundo-claro.png",
+    "viaLogoDark": "assets/logo-viadigital-sem-marca-fundo-escuro.png",
+    "cover": "assets/IMG_CAPA.png",
+    "graphics": [
+      "assets/GRAF_01.png",
+      "assets/GRAF_02.png",
+      "assets/GRAF_03.png",
+      "assets/GRAF_04.png",
+      "assets/GRAF_05.png"
+    ],
+    "textures": [
+      "assets/TEXT_01.png",
+      "assets/TEXT_06.png",
+      "assets/TEXT_02.png",
+      "assets/TEXT_05.png",
+      "assets/TEXT_03.png",
+      "assets/TEXT_04.png"
+    ],
+    "photos": [
+      "assets/FOTO_01.png",
+      "assets/FOTO_02.png",
+      "assets/FOTO_03.png",
+      "assets/FOTO_04.png"
+    ],
+    "mockups": [
+      "assets/MOCK_01.png",
+      "assets/MOCK_02.png",
+      "assets/MOCK_03.png"
+    ],
+    "icons": {
+      "steps": "assets/ICON_caminho.png",
+      "leaf": "assets/ICON_crescimento.png",
+      "stack": "assets/ICON_livro.png",
+      "rings": "assets/ICON-interseccao.png",
+      "sun": "assets/ICON-luz.png"
+    }
+  },
+  "downloads": {
+    "logoPrincipal": "assets/logo-principal.png",
+    "logoSecundaria": "assets/logo-secundaria.png",
+    "logoFundoEscuro": "assets/logo-fundo-escuro.png",
+    "logoMono": "assets/logo-mono.png",
+    "simbolo": "assets/simbolo.png",
+    "graphics": [
+      "assets/GRAF_01.png",
+      "assets/GRAF_02.png",
+      "assets/GRAF_03.png",
+      "assets/GRAF_04.png",
+      "assets/GRAF_05.png"
+    ],
+    "textures": [
+      "assets/TEXT_01.png",
+      "assets/TEXT_06.png",
+      "assets/TEXT_02.png",
+      "assets/TEXT_05.png",
+      "assets/TEXT_03.png",
+      "assets/TEXT_04.png"
+    ],
+    "photos": [
+      "assets/FOTO_01.png",
+      "assets/FOTO_02.png",
+      "assets/FOTO_03.png",
+      "assets/FOTO_04.png"
+    ],
+    "icons": {
+      "steps": "assets/ICON_caminho.png",
+      "leaf": "assets/ICON_crescimento.png",
+      "stack": "assets/ICON_livro.png",
+      "rings": "assets/ICON-interseccao.png",
+      "sun": "assets/ICON-luz.png"
+    }
+  },
+  "assetAlts": {
+    "logoPrincipal": "Logomarca de Dr. Deyvis Rocha, médico psiquiatra, com símbolo em três camadas de cor",
+    "logoSecundaria": "Assinatura de Dr. Deyvis Rocha para cabeçalhos e rodapés",
+    "logoFundoEscuro": "Logomarca de Dr. Deyvis Rocha para fundo escuro",
+    "logoMono": "Logomarca de Dr. Deyvis Rocha em uma cor, para carimbos, gravações e impressão em uma cor",
+    "simbolo": "Símbolo da marca de Dr. Deyvis Rocha, formado por três camadas sobrepostas em terracota, ocre e verde acinzentado",
+    "graphics": [
+      "Símbolo da marca completo, em três camadas sobrepostas de terracota, ocre e verde acinzentado",
+      "Versão suave do símbolo, em relevo sobre fundo escuro",
+      "Traço abstrato em curva, derivado do símbolo, em gradiente das três cores da marca",
+      "Arco de cor sobre um capitel clássico em traço fino, unindo arquitetura e identidade",
+      "Versão suave do arco e do capitel, em relevo sobre fundo escuro"
+    ],
+    "textures": [
+      "Superfície clara em tom de pedra, com veios naturais",
+      "Arco em pedra escura, verde acinzentado",
+      "Arco em pedra clara, com luz lateral suave",
+      "Arco em pedra, tom terracota profundo",
+      "Horizonte de telhados e cúpula ao amanhecer, com céu amplo",
+      "Horizonte de telhados e cúpula, em detalhe"
+    ],
+    "photos": [
+      "Ambiente de consultório com luz natural lateral",
+      "Detalhe de mesa de trabalho sob luz suave",
+      "Elementos naturais em tons terrosos",
+      "Espaço de espera com luz e sombra suaves"
+    ],
+    "mockups": [
+      "Cartão de visita de Dr. Deyvis Rocha",
+      "Perfil de Instagram de Dr. Deyvis Rocha aberto num celular",
+      "Material institucional com a logomarca de Dr. Deyvis Rocha"
+    ],
+    "icons": {
+      "steps": "Ícone de caminho em degraus, representando processo e trajetória",
+      "leaf": "Ícone de folha, representando crescimento e desenvolvimento",
+      "stack": "Ícone de livro, representando conhecimento e cultura",
+      "rings": "Ícone de interseção de círculos, representando o encontro entre ciência e humanidade",
+      "sun": "Ícone de sol, representando clareza e escuta"
+    }
+  },
+  "texts": {
+    "cover": {
+      "title": "Ciência,\nhumanidade e cultura.",
+      "intro": "Uma identidade construída a partir do cuidado psiquiátrico de Dr. Deyvis Rocha — atenção à história de cada pessoa, explicações claras e um repertório que atravessa medicina, literatura e filosofia."
+    },
+    "essence": {
+      "title": "Uma psiquiatria que\nconsidera a pessoa inteira.",
+      "intro": "O que orienta o trabalho de Deyvis e cada decisão desta marca.",
+      "essence": {
+        "title": "Cuidar do sofrimento, não apenas do diagnóstico.",
+        "text": "A avaliação médica orienta o tratamento. A história, o contexto e os significados que cada pessoa dá ao que vive também fazem parte da consulta."
+      },
+      "purpose": {
+        "title": "Participação nas decisões sobre o próprio tratamento.",
+        "text": "Explicar o que cada proposta de cuidado pode e não pode fazer, para que a pessoa atendida participe das escolhas sobre o seu acompanhamento."
+      },
+      "values": [
+        [
+          "A pessoa além do diagnóstico",
+          "A história, as relações e os significados de cada um têm espaço na consulta."
+        ],
+        [
+          "Ciência em diálogo com a cultura",
+          "A medicina fundamenta o cuidado; literatura, cinema, história e filosofia ajudam a compreender a experiência humana."
+        ],
+        [
+          "Serenidade diante da experiência",
+          "Falar do sofrimento com sobriedade, sem alarmismo e sem prometer felicidade permanente."
+        ],
+        [
+          "Cuidado construído em conjunto",
+          "Objetivos e limites do tratamento são explicados e revistos ao longo do acompanhamento."
+        ]
+      ],
+      "personality": [
+        "Sereno",
+        "Atento",
+        "Reflexivo",
+        "Culto",
+        "Empático"
+      ]
+    },
+    "positioning": {
+      "title": "Ciência, humanidade\ne cultura.",
+      "statement": "Cuidado psiquiátrico que considera sua história e seu contexto, com escuta atenta e explicações claras para que você participe das decisões sobre o tratamento.",
+      "messages": [
+        "Na consulta, conversamos sobre o que você está vivendo e sobre como isso afeta sua rotina.",
+        "As dúvidas sobre o tratamento também fazem parte da consulta.",
+        "A indicação de um tratamento depende da avaliação de cada pessoa."
+      ],
+      "tagline": "Ciência, humanidade e cultura."
+    },
+    "voice": {
+      "title": "Clara, reflexiva\ne serena.",
+      "intro": "A voz de Deyvis explica com cuidado e conversa com quem lê, sem perder a precisão médica.",
+      "attributes": [
+        [
+          "Clara",
+          "Frases diretas, palavras familiares e uma ideia por vez, com contexto suficiente para acompanhar o raciocínio."
+        ],
+        [
+          "Reflexiva",
+          "Perguntas podem abrir uma reflexão, mas nunca sugerem um diagnóstico. Referências culturais vêm com uma explicação breve."
+        ],
+        [
+          "Serena",
+          "Humor discreto quando o contexto permite, sem diminuir sofrimento nem ridicularizar sintomas."
+        ]
+      ],
+      "do": [
+        "Explicar termos técnicos quando forem necessários.",
+        "Apresentar uma ideia por vez, com contexto.",
+        "Primeira pessoa em textos autorais; terceira pessoa em biografias institucionais.",
+        "Indicar o que acontece depois de cada chamada para contato."
+      ],
+      "dont": [
+        "Linguagem de autoajuda ou frases motivacionais.",
+        "Promessas de cura, transformação garantida ou ausência de efeitos colaterais.",
+        "Psiquiatria apresentada como oposta à psicoterapia.",
+        "\"O melhor\", \"referência nacional\" ou comparações de mérito."
+      ]
+    },
+    "words": {
+      "use": [
+        "consulta psiquiátrica",
+        "acompanhamento",
+        "avaliação",
+        "história",
+        "contexto",
+        "escuta",
+        "decisões sobre o tratamento",
+        "cuidado"
+      ],
+      "avoid": [
+        "sessão de análise",
+        "processo analítico",
+        "cura",
+        "transformação garantida",
+        "o melhor",
+        "referência nacional"
+      ]
+    },
+    "logo": {
+      "title": "Um símbolo em\ntrês camadas.",
+      "intro": "O símbolo nasce da letra P, desdobrada em três camadas de cor — ciência, cultura e cuidado reunidas num só gesto. Cada versão da logomarca tem uma função."
+    },
+    "colors": {
+      "title": "Terracota, ocre\ne pietra serena.",
+      "intro": "Oito cores inspiradas na paleta de Florença: terracota e ocre para o calor, cinza-azulado e verde acinzentado para a sobriedade, tons claros de pedra para o respiro."
+    },
+    "typography": {
+      "title": "Presença editorial,\nclareza no corpo.",
+      "intro": "Hardcover Var dá peso e caráter aos títulos. Satoshi mantém textos, legendas e subtítulos claros e confortáveis de ler. Nas aplicações web (este Brandbook e o site), a dupla licenciada mais próxima é usada como equivalente — ver nota de implementação ao final desta seção.",
+      "alternatives": {
+        "canva": [
+          "Lora",
+          "Source Sans 3"
+        ],
+        "word": [
+          "Georgia",
+          "Calibri"
+        ],
+        "docs": [
+          "Lora",
+          "Source Sans 3"
+        ]
+      }
+    },
+    "icons": {
+      "intro": "Os mesmos traços do Estudo Conceitual, em linha fina, na cor da marca."
+    },
+    "graphics": {
+      "title": "Formas que vêm\ndo símbolo.",
+      "intro": "As três camadas do símbolo dão origem a um sistema de formas. Use para dar ritmo a capas e materiais, sem competir com o texto.",
+      "items": [
+        [
+          "Símbolo completo",
+          "As três camadas sobrepostas, para capas, fundos de post e aberturas de apresentação."
+        ],
+        [
+          "Símbolo em relevo",
+          "Versão suave do símbolo, para fundos escuros e materiais institucionais."
+        ],
+        [
+          "Curva do símbolo",
+          "Traço abstrato derivado do símbolo, para detalhes de canto e aberturas."
+        ],
+        [
+          "Arco e capitel",
+          "Elemento que une arquitetura clássica ao arco de cor da marca."
+        ],
+        [
+          "Curva do símbolo em linhas",
+          "Versão suave da curva do símbolo"
+        ]
+      ]
+    },
+    "textures": {
+      "title": "Matérias de\npedra e terra.",
+      "intro": "Superfícies sóbrias, inspiradas em pedra, arco e horizonte, para usar como fundo — sempre com área livre para o texto.",
+      "items": [
+        [
+          "Pedra clara",
+          "Fundo claro para posts e capas."
+        ],
+        [
+          "Arco verde acinzentado",
+          "Fundo escuro para destaques e citações."
+        ],
+        [
+          "Arco em pedra",
+          "Fundo claro e delicado, para materiais institucionais."
+        ],
+        [
+          "Arco em terracota",
+          "Fundo escuro e quente, para destaques alternativos."
+        ],
+        [
+          "Horizonte ao amanhecer",
+          "Fundo claro com bastante respiro, para capas com mais texto."
+        ],
+        [
+          "Horizonte em detalhe",
+          "Fundo claro com a cúpula em destaque, para materiais institucionais."
+        ]
+      ]
+    },
+    "photography": {
+      "title": "Luz natural,\npresença serena.",
+      "intro": "Fotos com luz lateral suave, saturação reduzida e uma textura levemente granulada — a mesma serenidade da consulta, antes mesmo da primeira palavra.",
+      "captions": [
+        "Presença",
+        "Consultório",
+        "Atenção",
+        "Luz e serenidade"
+      ],
+      "direction": [
+        "Luz natural lateral, suave, sem flash direto.",
+        "Saturação reduzida; paleta dialogando com terracota, ocre e verde acinzentado.",
+        "Textura fotográfica levemente granulada, quase analógica.",
+        "Enquadramentos com respiro, sem cenários frios ou de catálogo."
+      ],
+      "avoid": [
+        "Ambientes vazios e frios, com cara de consultório genérico.",
+        "Filtros fortes e cores saturadas.",
+        "Rostos de pacientes, mesmo com autorização.",
+        "Qualquer elemento que sugira diagnóstico ou situação clínica real."
+      ],
+      "ai": [
+        "Usar apenas para clima e ambientação, nunca como registro real do consultório ou de atendimento.",
+        "Manter a mesma luz lateral e a mesma paleta das fotos de referência.",
+        "Conferir mãos, objetos e textos antes de publicar."
+      ],
+      "guide": [
+        "Fotografar perto de uma janela, de dia, com luz lateral.",
+        "Evitar flash direto e luz frontal dura.",
+        "Buscar um fundo sóbrio, sem elementos que identifiquem pacientes.",
+        "Fazer fotos na vertical para redes e na horizontal para o site."
+      ]
+    },
+    "composition": {
+      "title": "Respiro, ordem\ne um ponto de calor.",
+      "intro": "Como combinar fontes, fotos, grafismos e texturas numa peça.",
+      "principles": [
+        [
+          "Respiro",
+          "Espaço livre em volta do texto e da logomarca."
+        ],
+        [
+          "Uma ideia por peça",
+          "Uma frase principal, com apoio curto — nunca uma lista de promessas."
+        ],
+        [
+          "Alinhamento",
+          "Textos alinhados à esquerda, margens preservadas."
+        ],
+        [
+          "Um destaque",
+          "A cor de destaque aparece em um ponto só da peça."
+        ]
+      ],
+      "examples": [
+        "Ciência, humanidade e cultura.",
+        "Uma escuta atenta, uma explicação clara.",
+        "Cuidado construído em conjunto."
+      ]
+    },
+    "responsibility": {
+      "intro": "A comunicação da marca segue as regras de publicidade médica do CFM e preserva a privacidade de pacientes.",
+      "professionLabel": "Medicina · CRM/RQE",
+      "profession": [
+        "Informar nome, a palavra médico, CRM com UF e especialidade com RQE em todos os materiais de divulgação.",
+        "Não prometer cura, resultado específico, prazos de melhora ou ausência de efeitos colaterais.",
+        "Não posicionar a psiquiatria como oposta à psicoterapia ou a outras abordagens de cuidado."
+      ],
+      "general": [
+        "Nunca publicar relatos, casos ou situações de pacientes, mesmo anonimizados.",
+        "Nunca usar depoimentos de pacientes, comparações de antes/depois ou superlativos de mérito profissional.",
+        "Não divulgar valor da consulta ou convênios — fora da autorização do bloco 5 do questionário.",
+        "Revisar textos feitos com IA antes de publicar."
+      ],
+      "source": "Resolução CFM nº 2.336/2023 — Manual de Publicidade Médica, Resolução Comentada (Capítulo II) e Aplicação Prática (Capítulo VI)."
+    },
+    "applications": {
+      "title": "A identidade\nem uso.",
+      "intro": "Exemplos de aplicação com logo, cores, fontes e elementos juntos.",
+      "items": [
+        [
+          "Cartão de visita",
+          "Frente com o símbolo; verso claro com nome, CRM/RQE e contato."
+        ],
+        [
+          "Instagram",
+          "Post com foto de ambiente, frase curta e assinatura — nunca uma chamada de urgência."
+        ],
+        [
+          "Material institucional",
+          "Capa com a logomarca, para apresentações e documentos do consultório."
+        ]
+      ],
+      "practices": [
+        "Uma frase por peça, com bastante respiro.",
+        "Ocre e terracota só para destaque — nunca o texto inteiro.",
+        "A logomarca sempre dentro da área de proteção.",
+        "Fotos com a mesma luz e a mesma paleta."
+      ]
+    },
+    "checklist": {
+      "profession": "O nome, a palavra médico, o CRM com UF e o RQE aparecem nos materiais de divulgação?"
+    },
+    "closing": {
+      "phrase": "Uma marca que escuta antes de falar — ciência, humanidade e cultura, numa só consulta."
+    }
+  }
+}
+</script>
+<script>
+/* ---------- fontes (mesmo código dos templates do Estudo e da Logomarca) ---------- */
+const FONT_FAMILIES={
+ 'Lora':['Lora',[['Lora-Regular',400],['Lora-Bold',700]],'serif'],
+ 'Libre Baskerville':['Libre_Baskerville',[['LibreBaskerville-Regular',400],['LibreBaskerville-Bold',700]],'serif'],
+ 'Fraunces':['Fraunces',[['Fraunces-Variable','400 700']],'serif'],
+ 'Manrope':['Manrope',[['Manrope-Regular',400],['Manrope-Bold',700]],'sans'],
+ 'Nunito Sans':['Nunito_Sans',[['NunitoSans-Variable','400 700']],'sans'],
+ 'Sora':['Sora',[['Sora-Variable','400 700']],'sans'],
+ 'Cormorant Garamond':['Cormorant_Garamond',[['CormorantGaramond-Regular',400],['CormorantGaramond-Bold',700]],'serif'],
+ 'Bitter':['Bitter',[['Bitter-Regular',400],['Bitter-Bold',700]],'serif'],
+ 'IBM Plex Sans':['IBM_Plex_Sans',[['IBMPlexSans-Regular',400],['IBMPlexSans-Bold',700]],'sans'],
+ 'Outfit':['Outfit',[['Outfit-Regular',400],['Outfit-Bold',700]],'sans'],
+ 'Prata':['Prata',[['Prata-Regular',400]],'serif'],
+ 'Corinthia':['Corinthia',[['Corinthia-Regular',400,'normal','149%']],'serif'],
+ 'Updock':['Updock',[['Updock-Regular',400,'normal','139%']],'serif'],
+ 'Source Sans 3':['Source_Sans_3',[['SourceSans3-Regular',400],['SourceSans3-Italic',400,'italic'],['SourceSans3-Bold',700]],'sans'],
+ 'Lato':['Lato',[['Lato-Regular',400],['Lato-Italic',400,'italic'],['Lato-Bold',700]],'sans'],
+ 'DM Sans':['DM_Sans',[['DMSans-Regular',400],['DMSans-Italic',400,'italic'],['DMSans-Bold',700]],'sans'],
+ 'Noto Sans':['Noto_Sans',[['NotoSans-Regular',400],['NotoSans-Italic',400,'italic'],['NotoSans-Bold',700]],'sans'],
+ 'Inter':['Inter',[['Inter-Regular',400],['Inter-Italic',400,'italic'],['Inter-Bold',700]],'sans'],
+ 'Barlow':['Barlow',[['Barlow-Regular',400],['Barlow-Italic',400,'italic'],['Barlow-Bold',700]],'sans'],
+ 'Source Serif 4':['Source_Serif_4',[['SourceSerif4-Regular',400],['SourceSerif4-Italic',400,'italic'],['SourceSerif4-Bold',700]],'serif'],
+ 'Work Sans':['Work_Sans',[['WorkSans-Regular',400],['WorkSans-Italic',400,'italic'],['WorkSans-Bold',700]],'sans'],
+ 'Raleway':['Raleway',[['Raleway-Regular',400],['Raleway-Italic',400,'italic'],['Raleway-Bold',700]],'sans']
+};
+const FONT_GROUPS={G01:['Lora','Source Sans 3'],G02:['Libre Baskerville','Lato'],G03:['Fraunces','DM Sans'],G04:['Manrope','Source Sans 3'],G05:['Nunito Sans','Noto Sans'],G06:['Sora','Inter'],G07:['Cormorant Garamond','Lato'],G08:['Bitter','Barlow'],G09:['IBM Plex Sans','Source Serif 4'],G10:['Outfit','Work Sans'],G11:['Prata','Raleway'],G12:['Corinthia','Raleway'],G13:['Updock','Barlow']};
+const SCRIPT_GROUPS=['G12','G13'];
+const FALLBACKS={serif:"Georgia,'Times New Roman',serif",sans:'Arial,Helvetica,sans-serif'};
+function applyFontGroup(id,fontPath){
+ const root=document.documentElement;
+ if(!FONT_GROUPS[id])return false;
+ const base=typeof fontPath==='string'&&/^(\.\.\/)*([\w\-]+\/)*$/.test(fontPath)?fontPath:'../../apoio/Fonts-Colors/';
+ const css=[];
+ FONT_GROUPS[id].forEach(name=>{const [dir,faces]=FONT_FAMILIES[name];faces.forEach(([file,weight,style='normal',adjust])=>css.push(`@font-face{font-family:'${name}';src:url('${base}${dir}/${file}.woff2') format('woff2');font-weight:${weight};font-style:${style};font-display:swap;${adjust?`size-adjust:${adjust};`:''}}`));});
+ let tag=document.getElementById('font-faces');if(!tag){tag=document.createElement('style');tag.id='font-faces';document.head.append(tag);}
+ tag.textContent=css.join('\n');
+ const [title,body]=FONT_GROUPS[id];
+ root.style.setProperty('--font-title',`'${title}',${FALLBACKS[FONT_FAMILIES[title][2]]}`);
+ root.style.setProperty('--font-body',`'${body}',${FALLBACKS[FONT_FAMILIES[body][2]]}`);
+ root.dataset.grupo=id;
+ if(SCRIPT_GROUPS.includes(id))root.dataset.estilo='manuscrita';else delete root.dataset.estilo;
+ root.dataset.italico=FONT_FAMILIES[body][1].some(f=>f[2]==='italic')?'sim':'nao';
+ return true;
+}
+function configureFonts(config,mode){
+ applyFontGroup(config.fontGroup,config.fontPath);
+ if(mode!=='client'){const fromHash=()=>{const id=location.hash.slice(1).toUpperCase();if(FONT_GROUPS[id]){applyFontGroup(id,config.fontPath);fontLabels();}};fromHash();window.addEventListener('hashchange',fromHash);}
+}
+
+/* ---------- utilidades ---------- */
+const $=id=>document.getElementById(id);
+const TOKENS=['--bg','--bg-secondary','--dark','--on-dark','--title','--text','--caption','--accent','--border','--button','--button-text'];
+const PRINCIPAL=['--bg','--dark','--title','--text','--accent','--button'];
+const USES={'--bg':'fundo principal','--bg-secondary':'fundo secundário','--dark':'fundos escuros','--on-dark':'textos sobre fundo escuro','--title':'títulos','--text':'textos','--caption':'legendas','--accent':'destaques','--border':'linhas e bordas','--button':'botões','--button-text':'texto dos botões'};
+const ICON_PATHS={
+ waves:'<path d="M7 32c25 12 39-28 66-15M7 53c25 12 39-28 66-15"/>',
+ stack:'<ellipse cx="40" cy="17" rx="11" ry="7"/><ellipse cx="40" cy="37" rx="19" ry="9"/><ellipse cx="40" cy="63" rx="29" ry="13"/>',
+ head:'<path d="M29 75C9 62 13 42 30 25 40 15 42 7 40 2c12 6 16 16 14 25l10 17-8 3 1 7-5 4c3 8-6 11-13 9l3 10M42 30c5-3 9-3 12 0M43 38l8 2"/>',
+ steps:'<path d="M8 72V56h16V40h16V24h16V8h16"/>',
+ leaf:'<path d="M35 66C14 57 12 38 13 18c18 6 31 19 25 38M36 66c-2-30 11-44 32-50 0 26-10 43-32 50ZM36 77c2-21 7-34 18-45"/>',
+ spark:'<path d="M40 5C38 29 29 38 5 40c24 2 33 11 35 35 2-24 11-33 35-35C51 38 42 29 40 5Z"/>',
+ rings:'<circle cx="28" cy="43" r="22"/><circle cx="49" cy="28" r="22"/><circle cx="49" cy="57" r="22"/>',
+ sun:'<circle cx="40" cy="40" r="19"/><path d="M40 3v10m0 54v10M3 40h10m54 0h10M14 14l7 7m38 38 7 7M14 66l7-7m38-38 7-7M26 6l4 10m20 48 4 10M6 26l10 4m48 20 10 4M6 54l10-4m48-20 10-4M26 74l4-10M50 16l4-10"/>'
+};
+const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined&&text!==null)e.textContent=String(text);if(cls)e.className=cls;return e;};
+const get=(o,path)=>path.split('.').reduce((v,k)=>v?.[k],o);
+const list=v=>Array.isArray(v)?v.filter(x=>x!==null&&x!==undefined&&x!==''):[];
+const str=v=>typeof v==='string'?v.trim():'';
+const isHex=v=>typeof v==='string'&&/^#[0-9a-f]{6}$/i.test(v.trim());
+const safePath=v=>typeof v==='string'&&/^[\w\-./]+\.(png|jpe?g|webp)$/i.test(v)&&!v.includes('..')&&!/^\//.test(v)?v:'';
+const safeUrl=v=>{try{const u=new URL(v);return u.protocol==='https:'&&!u.username&&!u.password?u.href:'';}catch{return '';}};
+function lum(hex){return hex.match(/[a-f\d]{2}/gi).map(v=>parseInt(v,16)/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4).reduce((s,v,i)=>s+v*[.2126,.7152,.0722][i],0);}
+function ratio(a,b){const [x,y]=[lum(a),lum(b)].sort((p,q)=>q-p);return (x+.05)/(y+.05);}
+const fmt=r=>r.toFixed(1).replace('.',',')+' : 1';
+function lines(el,text,isTitle){el.replaceChildren();String(text??'').split(isTitle?'\n':/\r?\n/).forEach((line,i)=>{if(i)el.append(isTitle?document.createElement('br'):document.createTextNode(' '));el.append(document.createTextNode(line));});}
+function fillList(id,items){const e=$(id);if(!e)return 0;e.replaceChildren();list(items).forEach(t=>e.append(node('li',t)));return list(items).length;}
+
+/* ---------- montagem ---------- */
+let CFG,TOK={};
+function setTokens(c){
+ const root=document.documentElement;
+ TOKENS.forEach(t=>{const v=c.tokens?.[t];if(isHex(v)){root.style.setProperty(t,v.trim());TOK[t]=v.trim().toUpperCase();}else TOK[t]=getComputedStyle(root).getPropertyValue(t).trim().toUpperCase();});
+}
+function fillTexts(c){
+ document.querySelectorAll('[data-text]').forEach(e=>{
+  let v=get(c,e.dataset.text);
+  if(!str(v)&&e.dataset.fallback)v=get(c,e.dataset.fallback);
+  if(!str(v)&&e.dataset.fallbackText)v=e.dataset.fallbackText;
+  lines(e,v,e.matches('h1,h2,h3'));
+  if(!str(v)&&e.matches('p'))e.hidden=true;
+ });
+}
+function fillAssets(c){
+ const a=c.assets||{},alts=c.assetAlts||{};
+ a.logoPhotoBg=a.logoPhotoBg||list(a.photos)[3]||list(a.textures)[1]||'';
+ document.querySelectorAll('[data-asset]').forEach(img=>{
+  const k=img.dataset.asset,src=safePath(a[k]);
+  if(src){img.src=src;if(!img.getAttribute('alt')&&img.getAttribute('aria-hidden')!=='true')img.alt=str(alts[k]);}
+  else img.removeAttribute('src');
+ });
+ document.querySelectorAll('[data-download]').forEach(l=>{
+  const k=l.dataset.download,src=safePath(c.downloads?.[k])||safePath(a[k]);
+  if(src)l.href=src;else{l.removeAttribute('href');l.setAttribute('aria-disabled','true');}
+ });
+ document.querySelectorAll('[data-texture="dark"]').forEach(s=>{const t=safePath(list(a.textures)[1]);if(t)s.style.backgroundImage=`url('${t}')`;});
+}
+function fillLinks(c){
+ document.querySelectorAll('[data-link]').forEach(l=>{
+  const u=safeUrl(c.links?.[l.dataset.link]);
+  if(u){l.href=u;l.target='_blank';l.rel='noopener';l.removeAttribute('aria-disabled');}
+  else{l.removeAttribute('href');l.setAttribute('aria-disabled','true');if(l.classList.contains('dl'))l.hidden=true;}
+ });
+}
+function renderEssence(t){
+ const v=$('values');v.replaceChildren();
+ list(t.essence?.values).forEach(p=>{if(!Array.isArray(p))return;const d=node('div');d.append(node('h4',p[0]),node('p',p[1]));v.append(d);});
+ const pe=$('personality');pe.replaceChildren();
+ list(t.essence?.personality).forEach(p=>pe.append(node('span',Array.isArray(p)?p[0]:p,'pill')));
+}
+function renderPositioning(t){
+ const m=$('messages');m.replaceChildren();
+ list(t.positioning?.messages).forEach((x,i)=>{const d=node('div','','card');d.append(node('span',String(i+1).padStart(2,'0'),'eyebrow'),node('h3',x));m.append(d);});
+ $('tagline-card').hidden=!str(t.positioning?.tagline);
+}
+function renderVoice(t){
+ const a=$('voice-attrs');a.replaceChildren();
+ list(t.voice?.attributes).forEach(p=>{if(!Array.isArray(p))return;const d=node('article','','card');d.append(node('h3',p[0]),node('p',p[1]));a.append(d);});
+ fillList('voice-do',t.voice?.do);fillList('voice-dont',t.voice?.dont);
+ const u=$('words-use'),v=$('words-avoid');u.replaceChildren();v.replaceChildren();
+ list(t.words?.use).forEach(w=>u.append(node('span',w,'pill')));
+ list(t.words?.avoid).forEach(w=>v.append(node('span',w,'pill off')));
+}
+function renderLogoRules(c){
+ const r=c.logoRules||{};
+ const cs=Number(r.clearSpace),mw=Number(r.minWidth);
+ const clear=cs>0&&cs<=1?cs:.25,min=mw>=20&&mw<=2000?Math.round(mw):120;
+ const box=$('clear-box'),H=Math.min(150,Math.max(90,window.innerWidth*.18));
+ box.style.setProperty('--logo-h',H+'px');box.style.setProperty('--pad',(H*clear)+'px');
+ box.querySelector('.inner').style.margin=(H*clear)+'px';
+ $('clear-label').textContent=Math.round(clear*100)+'%';
+ const ml=$('min-logo');ml.style.width=min+'px';$('min-ruler').style.width=min+'px';$('min-label').textContent=min+' px de largura';
+ $('bg-photo').hidden=r.onPhoto===false||!safePath(c.assets?.logoPhotoBg);
+}
+function renderSignature(c){
+ const s=c.signature||{};
+ const has=!!str(s.name);
+ $('sec-09').dataset.off=has?'':'1';
+ document.querySelectorAll('[data-sig]').forEach(box=>{box.replaceChildren();box.append(node('div',s.name,'name'));if(str(s.profession))box.append(node('div',s.profession,'prof'));if(str(s.registry))box.append(node('div',s.registry,'reg'));if(str(s.extra))box.append(node('div',s.extra,'prof'));});
+ $('sig-rule-reg').hidden=!str(s.registry);
+}
+function renderColors(c){
+ const pal=list(c.palette).filter(p=>isHex(p?.hex)).map(p=>({hex:p.hex.trim().toUpperCase(),name:str(p.name)}));
+ const P=$('palette');P.replaceChildren();
+ const light=TOK['--bg']||'#FFFFFF',dark=TOK['--dark']||'#000000';
+ P.style.setProperty('--cols',pal.length<=4?pal.length:pal.length<=6?pal.length:4);
+ pal.forEach(p=>{
+  const tokens=TOKENS.filter(t=>TOK[t]===p.hex);
+  const uses=tokens.map(t=>USES[t]);
+  const role=tokens.some(t=>PRINCIPAL.includes(t))?'Principal':tokens.length?'Secundária':'Apoio';
+  const fg=ratio(p.hex,dark)>=ratio(p.hex,light)?dark:light;
+  const b=node('button','','swatch');b.type='button';b.style.background=p.hex;b.style.color=fg;b.dataset.hex=p.hex;
+  b.setAttribute('aria-label',`${p.name||'Cor'} ${p.hex}. Copiar código`);
+  b.append(node('span',role,'role'),node('span','Copiar','copy'),node('strong',p.name||p.hex),node('span',p.hex,'hex'));
+  if(uses.length){const u=uses.join(', ');b.append(node('span',u.charAt(0).toUpperCase()+u.slice(1),'use'));}
+  P.append(b);
+ });
+ /* combinações: texto sobre fundo, a partir das cores reais da página */
+ const pairs=[['--title','--bg','Títulos sobre o fundo principal'],['--text','--bg','Textos sobre o fundo principal'],['--text','--bg-secondary','Textos sobre o fundo secundário'],['--on-dark','--dark','Textos sobre fundo escuro'],['--accent','--bg','Destaques sobre o fundo principal'],['--button-text','--button','Texto dos botões'],['--caption','--bg','Legendas'],['--accent','--dark','Destaques sobre fundo escuro']];
+ const seen=new Set(),rows=[];
+ pairs.forEach(([f,b,label])=>{const F=TOK[f],B=TOK[b];if(!isHex(F)||!isHex(B))return;const key=F+B;if(seen.has(key))return;seen.add(key);rows.push({F,B,label,r:ratio(F,B)});});
+ const tb=$('contrast').querySelector('tbody');tb.replaceChildren();
+ rows.forEach(x=>{const tr=document.createElement('tr');const ch=node('span','Aa','chip');ch.style.background=x.B;ch.style.color=x.F;
+  const td1=node('td');td1.append(ch);const use=node('td');const lvl=x.r>=4.5?['ok','Todos os textos.']:x.r>=3?['warn','Só títulos e textos grandes (24 px ou mais).']:['warn','Evitar para texto.'];use.append(node('span',lvl[1],lvl[0]));
+  tr.append(td1,node('td',`${x.label} · ${x.F} sobre ${x.B}`),node('td',fmt(x.r)),use);tb.append(tr);});
+ const name=h=>pal.find(p=>p.hex===h)?.name||h;
+ const G=$('combos-good');G.replaceChildren();
+ rows.filter(x=>x.r>=4.5).slice(0,4).forEach(x=>{const d=node('div','','combo');d.style.background=x.B;d.style.color=x.F;d.append(node('b','Aa'),node('span',`${name(x.F)} sobre ${name(x.B)} · ${fmt(x.r)}`));G.append(d);});
+ const all=[];pal.forEach(a=>pal.forEach(b=>{if(a.hex!==b.hex)all.push({F:a.hex,B:b.hex,r:ratio(a.hex,b.hex)});}));
+ const bad=[],used=new Set();all.filter(x=>x.r<3).sort((p,q)=>p.r-q.r).forEach(x=>{const k=[x.F,x.B].sort().join();if(used.has(k)||bad.length>=4)return;used.add(k);bad.push(x);});
+ const Bd=$('combos-bad');Bd.replaceChildren();
+ bad.forEach(x=>{const f=node('figure','','combo-fig');const d=node('div','','combo bad');d.style.background=x.B;d.style.color=x.F;d.append(node('b','Aa'));const cap=node('figcaption',`${name(x.F)} sobre ${name(x.B)} · ${fmt(x.r)}`);f.append(d,cap);Bd.append(f);});
+ $('bad-title').hidden=Bd.hidden=!bad.length;
+ const pass=rows.filter(x=>x.r>=4.5).length;
+ $('a11y-summary').textContent=`Nesta marca, ${pass} de ${rows.length} combinações de texto e fundo da página passam no contraste mínimo para qualquer tamanho de texto.`;
+}
+function fontLabels(){
+ const id=document.documentElement.dataset.grupo,pair=FONT_GROUPS[id];if(!pair)return;
+ const [t,b]=pair;$('font-title-name').textContent=t;$('font-body-name').textContent=b;
+ const w=n=>FONT_FAMILIES[n][1].map(f=>String(f[1]).includes(' ')?'400 a 700 (variável)':(f[2]==='italic'?'Itálico ':'')+f[1]).join(' · ');
+ $('t-weights').textContent=w(t);$('b-weights').textContent=w(b);
+ const script=SCRIPT_GROUPS.includes(id),italic=document.documentElement.dataset.italico==='sim';
+ $('sub-k').textContent=script?'Fonte de textos · 700':(FONT_FAMILIES[t][1].some(f=>f[1]===700||String(f[1]).includes(' '))?'Fonte de títulos · 700':'Fonte de títulos · 400');
+ $('quote-k').textContent=italic?'Fonte de textos · itálico 400':'Fonte de textos · 400, com fio de destaque';
+ const rules=['Títulos e frases de destaque na fonte de títulos; textos, listas, botões e legendas na fonte de textos.','Textos longos em peso 400, com entrelinha confortável.','Use negrito só para destacar palavras, nunca frases inteiras.'];
+ if(script)rules.push('A fonte manuscrita fica só nos títulos e no nome. Nunca em parágrafos, preços, listas ou instruções.','Não escreva a manuscrita em letras maiúsculas.');
+ if(!italic)rules.push('Esta fonte de textos não tem itálico próprio: não incline o texto artificialmente.');
+ if(t==='Prata')rules.push('A Prata tem um peso só: não simule negrito.');
+ rules.push('Não use outras fontes nem substitua a logo por texto digitado.');
+ fillList('type-rules',rules);
+}
+function renderAlternatives(t){
+ const alt=t.typography?.alternatives||{},tb=$('alts').querySelector('tbody');tb.replaceChildren();
+ [['canva','Canva'],['word','Word e PowerPoint'],['docs','Google Docs e Slides']].forEach(([k,label])=>{const v=alt[k];if(!Array.isArray(v))return;const tr=document.createElement('tr');tr.append(node('td',label),node('td',v[0]),node('td',v[1]));tb.append(tr);});
+ if(!tb.children.length)$('alts').closest('.card').hidden=true;
+}
+function iconSvg(name){return `<svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON_PATHS[name]}</svg>`;}
+function iconFile(name,color){return `<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 80 80" fill="none" stroke="${color}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${ICON_PATHS[name]}</svg>`;}
+function save(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},500);}
+function renderIcons(c){
+ const items=list(c.icons).filter(i=>Array.isArray(i)&&ICON_PATHS[i[0]]);
+ const box=$('icons');box.replaceChildren();
+ const color=TOK['--title']||'#000000',slug=str(c.brandName).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'marca';
+ items.forEach(([name,label])=>{
+  const card=node('div','','icon-card');
+  /* ícone da designer (ICON_<nome>.png), quando existir; senão, o desenho do Estudo na cor da marca */
+  const own=safePath(c.assets?.icons?.[name]);
+  if(own){const im=node('img');im.src=own;im.alt=str(c.assetAlts?.icons?.[name])||label;im.loading='lazy';card.append(im,node('span',label,'label'));
+   const dls=node('div','','dls'),a=node('a','Baixar PNG','dl');a.href=safePath(c.downloads?.icons?.[name])||own;a.download='';dls.append(a);card.append(dls);box.append(card);return;}
+  card.insertAdjacentHTML('beforeend',iconSvg(name));card.append(node('span',label,'label'));
+  const dls=node('div','','dls'),bs=node('button','Baixar SVG','dl'),bp=node('button','Baixar PNG','dl');bs.type=bp.type='button';
+  bs.onclick=()=>save(new Blob([iconFile(name,color)],{type:'image/svg+xml'}),`${slug}-icone-${name}.svg`);
+  bp.onclick=()=>{const img=new Image();img.onload=()=>{const cv=document.createElement('canvas');cv.width=cv.height=512;cv.getContext('2d').drawImage(img,0,0,512,512);cv.toBlob(b=>b&&save(b,`${slug}-icone-${name}.png`),'image/png');};img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(iconFile(name,color));};
+  dls.append(bs,bp);card.append(dls);box.append(card);
+ });
+ box.style.setProperty('--n',items.length);
+ $('sec-12').dataset.off=items.length?'':'1';
+}
+function figure(src,alt,title,text,dl){
+ const f=node('figure');const row=node('div','','fig-row');const cap=node('figcaption');
+ if(title)cap.append(node('strong',title));if(text)cap.append(document.createTextNode(text));
+ row.append(cap);
+ if(dl){const a=node('a','Baixar PNG','dl');a.href=dl;a.download='';a.style.marginTop='14px';row.append(a);}
+ return {f,row,cap};
+}
+function renderGraphics(c){
+ const src=list(c.assets?.graphics).map(safePath).filter(Boolean).slice(0,6),items=list(c.texts?.graphics?.items),alts=list(c.assetAlts?.graphics);
+ const g=$('graphics');g.replaceChildren();g.className='graphic-grid reveal n'+src.length;
+ src.forEach((s,i)=>{const it=items[i]||[];const {f,row}=figure(s,alts[i],it[0],it[1],list(c.downloads?.graphics)[i]||s);const fr=node('div','','g-frame');const im=node('img');im.src=s;im.alt=str(alts[i]);im.loading='lazy';fr.append(im);f.append(fr,row);g.append(f);});
+ $('sec-13').dataset.off=src.length?'':'1';
+}
+function renderTextures(c){
+ const src=list(c.assets?.textures).map(safePath).filter(Boolean).slice(0,6),items=list(c.texts?.textures?.items),alts=list(c.assetAlts?.textures);
+ const g=$('textures');g.replaceChildren();g.className='texture-grid reveal'+(src.length===4?' n4':'');
+ src.forEach((s,i)=>{const it=items[i]||[];const {f,row,cap}=figure(s,alts[i],it[0],it[1],list(c.downloads?.textures)[i]||s);if(i<2)cap.prepend(node('span',i===0?'Fundo claro':'Fundo escuro','t-badge'));const im=node('img','','t-img');im.src=s;im.alt=str(alts[i]);im.loading='lazy';f.append(im,row);g.append(f);});
+ $('sec-14').dataset.off=src.length?'':'1';
+}
+function renderPhotos(c){
+ const src=list(c.assets?.photos).map(safePath).filter(Boolean).slice(0,4),caps=list(c.texts?.photography?.captions),alts=list(c.assetAlts?.photos);
+ const g=$('photos');g.replaceChildren();
+ const layout=src.length===4?['tall','wide','','']:src.length===3?['tall','wide','']:src.length===2?['wide','wide']:['wide'];
+ src.forEach((s,i)=>{const f=node('figure','',layout[i]||'');const im=node('img');im.src=s;im.alt=str(alts[i]);im.loading='lazy';f.append(im);if(caps[i])f.append(node('figcaption',caps[i]));g.append(f);});
+ if(src.length<3)g.style.gridTemplateColumns='1fr 1fr';
+ const t=c.texts?.photography||{};
+ fillList('photo-direction',t.direction);fillList('photo-avoid',t.avoid);
+ const ai=fillList('photo-ai',t.ai);$('photo-ai').closest('.card').hidden=!ai;
+ const guide=fillList('photo-guide-list',t.guide);$('photo-guide').hidden=!(c.conditions?.photoGuide===true&&guide);
+ $('sec-15').dataset.off=src.length?'':'1';
+}
+function renderComposition(c){
+ const t=c.texts?.composition||{},a=c.assets||{};
+ const pr=$('principles');pr.replaceChildren();
+ list(t.principles).slice(0,4).forEach(p=>{if(!Array.isArray(p))return;const d=node('div','','card');d.append(node('h3',p[0]),node('p',p[1]));pr.append(d);});
+ const ex=list(t.examples),cover=str(c.texts?.cover?.title).replace(/\n/g,' ');
+ const tex=list(a.textures).map(safePath),graf=list(a.graphics).map(safePath).filter(Boolean),ph=list(a.photos).map(safePath).filter(Boolean);
+ const box=$('compo');box.replaceChildren();
+ const sig=(k)=>{const i=node('img','','sig');const s=safePath(a[k]);if(s)i.src=s;i.alt='';return i;};
+ if(tex[0]){const d=node('div','','comp light');d.style.backgroundImage=`url('${tex[0]}')`;const top=node('div');top.append(node('p',ex[0]||cover,'phrase'),node('div','','rule'));d.append(top);if(graf[0]){const g=node('img','','graf');g.src=graf[0];g.alt='';d.append(g);}d.append(sig('logoSecundaria'));box.append(d);}
+ if(tex[1]){const d=node('div','','comp deep');d.style.backgroundImage=`url('${tex[1]}')`;const dk=sig('logoFundoEscuro');dk.style.height='92px';d.append(dk);const bot=node('div');bot.append(node('div','','rule'),node('p',ex[1]||cover,'phrase'));d.append(bot);box.append(d);}
+ if(ph[1]||ph[0]){const d=node('div','','comp split');const im=node('img','','ph');im.src=ph[1]||ph[0];im.alt='';const pn=node('div','','panel');pn.append(node('p',ex[2]||cover,'phrase'));const r=node('div');r.style.cssText='display:flex;justify-content:space-between;align-items:center;gap:12px';r.append(node('span','Saiba mais','mini-btn'));const s=sig('simbolo');s.style.height='38px';r.append(s);pn.append(r);d.append(im,pn);box.append(d);}
+ $('sec-16').dataset.off=box.children.length?'':'1';
+}
+function renderResponsibility(c){
+ const t=c.texts?.responsibility||{};
+ const n=fillList('resp-pro',t.profession);$('resp-pro-card').hidden=!n;
+ if(str(t.professionLabel))$('resp-pro-label').textContent=t.professionLabel;
+ fillList('resp-general',t.general);
+}
+function renderApplications(c){
+ const src=list(c.assets?.mockups).map(safePath).filter(Boolean).slice(0,3),items=list(c.texts?.applications?.items),alts=list(c.assetAlts?.mockups);
+ const g=$('mocks');g.replaceChildren();
+ src.forEach((s,i)=>{const it=items[i]||[];const {f,row}=figure(s,alts[i],it[0],it[1]);const im=node('img','','m-img');im.src=s;im.alt=str(alts[i]);im.loading='lazy';f.append(im,row);g.append(f);});
+ fillList('app-practices',c.texts?.applications?.practices);
+ $('sec-19').dataset.off=src.length?'':'1';
+}
+function renderChecklist(c){
+ const base=['A logo certa para o fundo, com a área de proteção respeitada?','As cores são as da paleta, com contraste para ler bem?','Títulos e textos estão nas fontes da marca?','A frase está no tom de voz da marca?','A foto segue a linguagem fotográfica e tem autorização de uso?','Há uma ideia principal por peça, com espaço para respirar?','O texto foi revisado, sem erros e sem promessas exageradas?'];
+ const pro=str(c.texts?.checklist?.profession);
+ const ul=$('checklist');ul.replaceChildren();
+ const items=base.map(t=>[t,false]);if(pro)items.push([pro,true]);
+ items.forEach(([t,isPro],i)=>{const li=node('li'),b=node('button');b.type='button';b.setAttribute('aria-pressed','false');const box=node('span','','box');const tx=node('span');if(isPro)tx.append(node('span','Regra da profissão','pro'));tx.append(document.createTextNode(t));b.append(box,tx);b.onclick=()=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');li.append(b);ul.append(li);});
+}
+function renderFiles(c){
+ const a=c.assets||{},d=c.downloads||{},box=$('files');box.replaceChildren();
+ const slug=str(c.brandName)||'Marca';
+ const group=(title,desc,entries)=>{entries=entries.filter(e=>e[1]);if(!entries.length)return;const g=node('div','','file-group');const h=node('div');h.append(node('h3',title));if(desc)h.append(node('p',desc));const l=node('div','','file-list');entries.forEach(([label,href])=>{const x=node('a',label,'dl');x.href=href;x.download='';l.append(x);});g.append(h,l);box.append(g);};
+ const p=k=>safePath(d[k])||safePath(a[k]);
+ group('Logomarca','PNG com fundo transparente.',[['Principal',p('logoPrincipal')],['Secundária',p('logoSecundaria')],['Fundo escuro',p('logoFundoEscuro')],['Uma cor',p('logoMono')],['Símbolo',p('simbolo')]]);
+ const arr=(k,label)=>list(a[k]).map((s,i)=>[`${label} ${String(i+1).padStart(2,'0')}`,safePath(list(d[k])[i])||safePath(s)]);
+ group('Grafismos','PNG com fundo transparente.',arr('graphics','Grafismo'));
+ group('Texturas','Para fundos de posts, capas e apresentações.',arr('textures','Textura'));
+ const ic=c.assets?.icons&&typeof c.assets.icons==='object'?c.assets.icons:{};
+ group('Ícones','PNG com fundo transparente.',Object.keys(ic).filter(k=>ICON_PATHS[k]).map(k=>[ (list(c.icons).find(i=>Array.isArray(i)&&i[0]===k)||[k,k])[1], safePath(c.downloads?.icons?.[k])||safePath(ic[k])]));
+ group('Fotos de referência','Referência de estilo. Não publique como fotos de projetos seus.',arr('photos','Foto'));
+ group('Sua marca em uma tela','PNG vertical, para o celular.',[['Baixar imagem',p('marcaTela')]]);
+ const fonts=FONT_GROUPS[c.fontGroup];
+ if(fonts){const g=node('div','','file-group');const h=node('div');h.append(node('h3','Fontes'),node('p','Licença aberta (SIL Open Font License).'));const l=node('div','','file-list');fonts.forEach(f=>l.append(node('span',f)));const u=safeUrl(c.links?.driveFolder);if(u){const x=node('a','Na pasta do Drive','dl');x.href=u;x.target='_blank';x.rel='noopener';l.append(x);}g.append(h,l);box.append(g);}
+}
+function buildNav(){
+ const nav=$('nav');nav.replaceChildren();let n=0;
+ document.querySelectorAll('main>section').forEach(s=>{
+  const off=s.dataset.off==='1';s.hidden=off;
+  if(off||s.id==='sec-01')return;
+  const num=s.querySelector('.num');if(num&&s.id!=='sec-23'){n++;num.textContent=String(n).padStart(2,'0');}
+  if(s.dataset.nav){const a=node('a',s.dataset.nav);a.href='#'+s.id;nav.append(a);}
+ });
+ const links=[...nav.querySelectorAll('a')];
+ if('IntersectionObserver' in window){const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id));}}),{rootMargin:'-45% 0px -50% 0px'});document.querySelectorAll('main>section[data-nav]').forEach(s=>obs.observe(s));}
+}
+function configureValidation(c,mode){
+ const version=Number.isInteger(c.version)?c.version:0,rounds=Number.isInteger(c.completedAdjustmentRounds)?c.completedAdjustmentRounds:-1;
+ const coherent=version>=1&&version<=3&&rounds===version-1;
+ const last=coherent&&version===3;
+ if($('approve')){
+   $('adjust').hidden=last;if(last)$('approve').textContent='Aprovar brand book';
+   const valid=mode==='client'&&coherent&&!!str(c.clientRecordId)&&!!str(c.deliveryId);
+   function link(id,raw,action){const e=$(id);e.removeAttribute('href');e.setAttribute('aria-disabled','true');e.setAttribute('tabindex','-1');if(!valid||e.hidden)return false;const u=safeUrl(raw);if(!u)return false;const url=new URL(u);Object.entries({cliente:c.clientRecordId,entrega:c.deliveryId,acao:action,versao:version,rodada:rounds}).forEach(([k,v])=>url.searchParams.set(k,String(v)));e.href=url.href;e.removeAttribute('aria-disabled');e.removeAttribute('tabindex');return true;}
+   const a=link('approve',c.urls?.approve,'aprovar'),b=last||link('adjust',c.urls?.adjust,'ajustar');
+   $('warning').textContent=mode==='demo'?'Demonstração: os botões estão desativados.':mode==='internal'?'Prévia interna: os botões ficam ativos na versão enviada ao cliente.':(a&&b)?'':'Os botões estão temporariamente indisponíveis. Fale com a via.digital pelo WhatsApp.';
+   $('deadline').hidden=mode==='demo'||!str(c.responseDeadline);
+   if(!$('deadline').hidden)$('deadline').textContent=`Para não atrasar o cronograma, você tem até ${c.responseDeadline} para responder.`;
+ }
+ $('hero-version').textContent=`Identidade visual e verbal · v${coherent?version:1}`;
+ $('footer-note').textContent=`${str(c.brandName)} · Brand Book · v${coherent?version:1} · © 2026 via.digital`;
+}
+function interactions(){
+ const toast=document.querySelector('.toast');let tm;
+ document.querySelectorAll('.swatch').forEach(b=>b.addEventListener('click',async()=>{const h=b.dataset.hex;try{await navigator.clipboard.writeText(h);toast.textContent=h+' copiado';}catch{toast.textContent=h;}toast.classList.add('show');clearTimeout(tm);tm=setTimeout(()=>toast.classList.remove('show'),1800);}));
+ const els=document.querySelectorAll('.reveal');
+ if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(e=>e.classList.add('visible'));return;}
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}}),{threshold:.06});
+ els.forEach(e=>io.observe(e));
+}
+function init(c){
+ CFG=c;
+ const mode=['demo','internal','client'].includes(c.mode)?c.mode:'internal';
+ setTokens(c);configureFonts(c,mode);fontLabels();
+ $('mode-label').textContent=mode==='demo'?'Demonstração · marca e conteúdo fictícios':mode==='internal'?'Prévia interna · aguardando validação da via.digital':`Brand Book - ${str(c.clientName)}`;
+ document.title=`${str(c.brandName)||'Marca'} · Brand Book`;
+ const t=c.texts||{};
+ fillTexts(c);fillAssets(c);fillLinks(c);
+ renderEssence(t);renderPositioning(t);renderVoice(t);renderLogoRules(c);renderSignature(c);renderColors(c);renderAlternatives(t);
+ renderIcons(c);renderGraphics(c);renderTextures(c);renderPhotos(c);renderComposition(c);renderResponsibility(c);renderApplications(c);renderChecklist(c);
+ $('sec-21').dataset.off=safePath(c.assets?.marcaTela)?'':'1';
+ renderFiles(c);buildNav();configureValidation(c,mode);interactions();
+ window.addEventListener('resize',()=>renderLogoRules(c),{passive:true});
+}
+try{const config=JSON.parse($('brandbook-config').textContent);if(!config||typeof config!=='object'||Array.isArray(config))throw Error('Configuração inválida');init(config);}
+catch(error){$('fatal').hidden=false;$('fatal').textContent='Não foi possível carregar os dados deste brand book. Solicite uma revisão à via.digital.';document.querySelectorAll('.btn').forEach(e=>{e.removeAttribute('href');e.setAttribute('aria-disabled','true');e.setAttribute('tabindex','-1');});console.error(error);}
+</script>
+</body>
+</html>
