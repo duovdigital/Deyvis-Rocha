@@ -189,7 +189,7 @@ h1{font-size:clamp(36px,3.9vw,56px);line-height:1.14;letter-spacing:-.018em;colo
  .menu{display:none;position:absolute;inset:100% 0 auto;background:var(--fundo);border-bottom:1px solid var(--pedra);padding:14px 24px 28px;flex-direction:column;align-items:stretch;gap:0}
  .menu.aberto{display:flex}.menu a{font-size:20px;padding:13px 0;border-bottom:1px solid var(--linha)}
  .filosofia .c,.sobre .c,.abordagem .cab,.demandas .c,.atendimento .cab.com,.duvidas .c,.contato .c{grid-template-columns:1fr}
- .retrato{order:-1;max-width:420px;margin-top:0;min-height:0}.retrato img{position:static;height:auto}.demandas .cab .fita{display:none}.formacao ul{grid-template-columns:1fr;gap:14px}
+ .retrato{max-width:420px;margin-top:0;min-height:0}.retrato img{position:static;height:auto}.demandas .cab .fita{display:none}.formacao ul{grid-template-columns:1fr;gap:14px}
  .filosofia .arco{max-width:420px;order:2}
  .tres{grid-template-columns:1fr}
  .pratico dl{grid-template-columns:1fr 1fr}
@@ -206,6 +206,8 @@ h1{font-size:clamp(36px,3.9vw,56px);line-height:1.14;letter-spacing:-.018em;colo
  .abertura .apoio{font-size:17px;margin:20px 0 32px}.abre{font-size:17px}.abertura .botao,.contato .botao,.atendimento .botao{width:100%}
  .consultas{grid-template-columns:1fr}.consultas>div,.consultas>div+div{padding:34px 0;border-left:0}.consultas>div+div{border-top:1px solid var(--pedra)}.pratico{border-radius:0 60px 0 0;margin-inline:-20px;padding:36px 20px 44px}.pratico dl{grid-template-columns:1fr}
  .lista>div{grid-template-columns:1fr}.contato dl{grid-template-columns:1fr}
+ .atendimento{padding-bottom:0}.pratico{border-radius:0 60px 0 0;padding-bottom:64px}
+ .contato{background-position:0 0,var(--contato-x,100%) bottom}
  .atendimento .vaga{border-radius:0 90px 0 0}.atendimento .foto{border-radius:90px 0 0 0}
  .acolhe{padding:28px 24px}
  .duvidas details p{padding-right:0}
